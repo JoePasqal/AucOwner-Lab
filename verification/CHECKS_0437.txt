@@ -1,0 +1,62 @@
+Python syntax OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s migration/tests -q
+----------------------------------------------------------------------
+Ran 16 tests in 0.046s
+
+OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s update/tests -q
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s tests -q
+----------------------------------------------------------------------
+Ran 543 tests in 12.797s
+
+OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python verification/balance_http.py
+Legacy journal, balance HTTP, per-region totals, edit/sale/removal, zero/clear, validation, and restart: OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python verification/watch_http.py
+HTTP analysis from watch, missing/fresh/stale snapshots and two non-current regions: OK
+API EU qatest1 lots
+API EU qatest1 history
+API NA qatest2 lots
+API NA qatest2 history
+
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/app.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/chart.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/history-ui.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/journal-stats.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/market-assistant.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/personal-trades.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/trade-plan.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/trades.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --check /workspace/scratch/8d169b504700/aucowner_local_lab_0437/files/web/watch.js
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node verification/balance_ui.cjs
+History period and all-time profit, region switch, portfolio rendering, draft and form submit: OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node verification/watch_ui.cjs
+Watch card, matching rows, signal, stable rendering and click routing: OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node verification/boost_ui.cjs
+Boost stale/error warnings, escaping, stopped-search toast gate and analysis refresh flag: OK
+
+RUN /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node verification/selection_ui.cjs
+Selection multi-lot cards, pace, risk label, unchanged row count and filter hydration: OK
+
+Failed commands: 0

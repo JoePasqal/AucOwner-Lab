@@ -1,0 +1,4403 @@
+{
+  "version": 2,
+  "source": "User workbooks 2026-11-02 and 2026-11-03; explicit barter, session and attachment exclusions",
+  "items": [
+    {
+      "name": "M16A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 5,
+      "ids": [
+        "lyl7j"
+      ]
+    },
+    {
+      "name": "АКС-74У",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 6,
+      "ids": [
+        "5ldwg"
+      ]
+    },
+    {
+      "name": "K2",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 7,
+      "ids": [
+        "96mr0"
+      ]
+    },
+    {
+      "name": "M16A2",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 8,
+      "ids": [
+        "okv0o"
+      ]
+    },
+    {
+      "name": "АКС-74",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 9,
+      "ids": [
+        "1rd56"
+      ]
+    },
+    {
+      "name": "K2C1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 10,
+      "ids": [
+        "okvr4"
+      ]
+    },
+    {
+      "name": "M16A3",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 11,
+      "ids": [
+        "j5lk7"
+      ]
+    },
+    {
+      "name": "АК-74М",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 12,
+      "ids": [
+        "vjr1n"
+      ]
+    },
+    {
+      "name": "Поношенный L85A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 13,
+      "ids": [
+        "j5l77"
+      ]
+    },
+    {
+      "name": "Поношенный SIG SG 550",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 14,
+      "ids": [
+        "m023j"
+      ]
+    },
+    {
+      "name": "M4A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 15,
+      "ids": [
+        "zz7y2"
+      ]
+    },
+    {
+      "name": "АКМ",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 16,
+      "ids": [
+        "5ldkg"
+      ]
+    },
+    {
+      "name": "АН-94 «Абакан»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 17,
+      "ids": [
+        "okv7o"
+      ]
+    },
+    {
+      "name": "L85A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 18,
+      "ids": [
+        "g4060"
+      ]
+    },
+    {
+      "name": "Поношенный HK G3A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 19,
+      "ids": [
+        "0r3nd"
+      ]
+    },
+    {
+      "name": "SIG SG 550",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 20,
+      "ids": [
+        "wjogp"
+      ]
+    },
+    {
+      "name": "LWRC M6",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 21,
+      "ids": [
+        "3gr6z"
+      ]
+    },
+    {
+      "name": "АК-103",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 22,
+      "ids": [
+        "7lrz3"
+      ]
+    },
+    {
+      "name": "АКМ «Тишина»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 23,
+      "ids": [
+        "dmqg5"
+      ]
+    },
+    {
+      "name": "АН-94М «Абакан»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 24,
+      "ids": [
+        "rwrng"
+      ]
+    },
+    {
+      "name": "FN F2000",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 25,
+      "ids": [
+        "p6r26"
+      ]
+    },
+    {
+      "name": "HK G36C",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 26,
+      "ids": [
+        "zz7j2"
+      ]
+    },
+    {
+      "name": "SIG 516",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 27,
+      "ids": [
+        "knlo3"
+      ]
+    },
+    {
+      "name": "HK G3A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 28,
+      "ids": [
+        "4q09p"
+      ]
+    },
+    {
+      "name": "АК-203",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 29,
+      "ids": [
+        "2odq0"
+      ]
+    },
+    {
+      "name": "ОЦ-14 «Гроза»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 30,
+      "ids": [
+        "5ld1g"
+      ]
+    },
+    {
+      "name": "АС «Вал»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 31,
+      "ids": [
+        "y375z"
+      ]
+    },
+    {
+      "name": "АЕК-971",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 32,
+      "ids": [
+        "j5l37"
+      ]
+    },
+    {
+      "name": "FN F2000 Tactical",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 33,
+      "ids": [
+        "knl30"
+      ]
+    },
+    {
+      "name": "KS-1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 34,
+      "ids": [
+        "qjv99"
+      ]
+    },
+    {
+      "name": "АК-15",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 35,
+      "ids": [
+        "6wr5j"
+      ]
+    },
+    {
+      "name": "АШ-12",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 36,
+      "ids": [
+        "lyl3j"
+      ]
+    },
+    {
+      "name": "АМБ-17",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 37,
+      "ids": [
+        "7lry3"
+      ]
+    },
+    {
+      "name": "А-545",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 38,
+      "ids": [
+        "wjo4p"
+      ]
+    },
+    {
+      "name": "АКС чистильщика",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 39,
+      "ids": [
+        "knl70",
+        "y3720"
+      ]
+    },
+    {
+      "name": "АМ-17",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 40,
+      "ids": [
+        "dmqk5"
+      ]
+    },
+    {
+      "name": "Walther MPK",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 41,
+      "ids": [
+        "y37wz"
+      ]
+    },
+    {
+      "name": "ПП-91 «Кедр»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 42,
+      "ids": [
+        "96mj0"
+      ]
+    },
+    {
+      "name": "Vz.68 Škorpion",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 43,
+      "ids": [
+        "m02dj"
+      ]
+    },
+    {
+      "name": "«Гепард»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 44,
+      "ids": [
+        "okv2o"
+      ]
+    },
+    {
+      "name": "IMI Uzi",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 45,
+      "ids": [
+        "g40d0"
+      ]
+    },
+    {
+      "name": "ПП-2000",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 46,
+      "ids": [
+        "4q0lp"
+      ]
+    },
+    {
+      "name": "АЕК-919К «Каштан»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 47,
+      "ids": [
+        "zz742"
+      ]
+    },
+    {
+      "name": "Spectre M4",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 48,
+      "ids": [
+        "qjvo6"
+      ]
+    },
+    {
+      "name": "ПП-19-01 «Витязь»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 49,
+      "ids": [
+        "y37dz"
+      ]
+    },
+    {
+      "name": "ПП-19 «Бизон-2-01»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 50,
+      "ids": [
+        "zz7d2"
+      ]
+    },
+    {
+      "name": "СР-2М «Вереск»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 51,
+      "ids": [
+        "knlq0"
+      ]
+    },
+    {
+      "name": "HK UMP45",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 52,
+      "ids": [
+        "n4p76"
+      ]
+    },
+    {
+      "name": "«Витязь-СН»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 53,
+      "ids": [
+        "p6r76"
+      ]
+    },
+    {
+      "name": "FN P90",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 54,
+      "ids": [
+        "5ldrg"
+      ]
+    },
+    {
+      "name": "СР-3 «Вихрь»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 55,
+      "ids": [
+        "3grdz"
+      ]
+    },
+    {
+      "name": "HK MP5",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 56,
+      "ids": [
+        "1rdg6"
+      ]
+    },
+    {
+      "name": "Beretta Mx4 Storm",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 57,
+      "ids": [
+        "vjr7n"
+      ]
+    },
+    {
+      "name": "ППК-20",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 58,
+      "ids": [
+        "dmq75"
+      ]
+    },
+    {
+      "name": "TDI KRISS Vector",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 59,
+      "ids": [
+        "y37qz"
+      ]
+    },
+    {
+      "name": "СР-3М",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 60,
+      "ids": [
+        "vjryn"
+      ]
+    },
+    {
+      "name": "SIG MPX",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 61,
+      "ids": [
+        "3gr1z"
+      ]
+    },
+    {
+      "name": "Scorpion EVO III",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 62,
+      "ids": [
+        "2od90"
+      ]
+    },
+    {
+      "name": "Поношенный L86A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 63,
+      "ids": [
+        "knl43"
+      ]
+    },
+    {
+      "name": "РПД",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 64,
+      "ids": [
+        "zz7m9"
+      ]
+    },
+    {
+      "name": "РПК-74",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 65,
+      "ids": [
+        "g405g"
+      ]
+    },
+    {
+      "name": "L86A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 66,
+      "ids": [
+        "g407g"
+      ]
+    },
+    {
+      "name": "Поношенный ПКП",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 67,
+      "ids": [
+        "4q0rl"
+      ]
+    },
+    {
+      "name": "ПКП «Печенег»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 68,
+      "ids": [
+        "zz2g9"
+      ]
+    },
+    {
+      "name": "DSA RPD",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 69,
+      "ids": [
+        "knmy3"
+      ]
+    },
+    {
+      "name": "Карабин Мосина",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 70,
+      "ids": [
+        "1r7rg"
+      ]
+    },
+    {
+      "name": "ВСС «Винторез»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 71,
+      "ids": [
+        "knmpy"
+      ]
+    },
+    {
+      "name": "Винтовка Мосина",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 72,
+      "ids": [
+        "g4m2p"
+      ]
+    },
+    {
+      "name": "ВСС-М «Винторез»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 73,
+      "ids": [
+        "zz2ky"
+      ]
+    },
+    {
+      "name": "СКТ-40",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 74,
+      "ids": [
+        "1r79g"
+      ]
+    },
+    {
+      "name": "СКС",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 75,
+      "ids": [
+        "g4m46"
+      ]
+    },
+    {
+      "name": "Поношенный Winchester M70",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 76,
+      "ids": [
+        "zz23y"
+      ]
+    },
+    {
+      "name": "СВТ-40",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 77,
+      "ids": [
+        "wj732"
+      ]
+    },
+    {
+      "name": "СКС-Т",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 78,
+      "ids": [
+        "qj2yj"
+      ]
+    },
+    {
+      "name": "Winchester M70",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 79,
+      "ids": [
+        "g4mn6"
+      ]
+    },
+    {
+      "name": "СВД",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 80,
+      "ids": [
+        "g4mk6"
+      ]
+    },
+    {
+      "name": "M1A",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 81,
+      "ids": [
+        "knm5y"
+      ]
+    },
+    {
+      "name": "Поношенный M40A5",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 82,
+      "ids": [
+        "y32gk"
+      ],
+      "aliases": [
+        "Поношенная M40A5"
+      ]
+    },
+    {
+      "name": "СВУ",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 83,
+      "ids": [
+        "5lno1"
+      ]
+    },
+    {
+      "name": "МЦ-558",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 84,
+      "ids": [
+        "ly2rk"
+      ]
+    },
+    {
+      "name": "СВД-С",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 85,
+      "ids": [
+        "rw2vv"
+      ]
+    },
+    {
+      "name": "M1A FA",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 86,
+      "ids": [
+        "zz2wy"
+      ]
+    },
+    {
+      "name": "M40A5",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 87,
+      "ids": [
+        "5lny1"
+      ]
+    },
+    {
+      "name": "СВД-М",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 88,
+      "ids": [
+        "vj20r"
+      ]
+    },
+    {
+      "name": "ВССК «Выхлоп»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 89,
+      "ids": [
+        "qj23j"
+      ]
+    },
+    {
+      "name": "Mk 14 EBR",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 90,
+      "ids": [
+        "p635w"
+      ]
+    },
+    {
+      "name": "L96A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 91,
+      "ids": [
+        "wj7l2"
+      ]
+    },
+    {
+      "name": "Winchester 1887",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 92,
+      "ids": [
+        "5ln3q"
+      ]
+    },
+    {
+      "name": "Обрез БМ-16",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 93,
+      "ids": [
+        "969ky"
+      ]
+    },
+    {
+      "name": "Shorty 590",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 94,
+      "ids": [
+        "5ln0q"
+      ]
+    },
+    {
+      "name": "Обрез ТОЗ-34",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 95,
+      "ids": [
+        "y32y3"
+      ]
+    },
+    {
+      "name": "Mossberg 500",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 96,
+      "ids": [
+        "zz2om"
+      ]
+    },
+    {
+      "name": "БМ-16",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 97,
+      "ids": [
+        "1r742"
+      ]
+    },
+    {
+      "name": "Mossberg 590A1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 98,
+      "ids": [
+        "zz2nm"
+      ]
+    },
+    {
+      "name": "ИЖ-81",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 99,
+      "ids": [
+        "5lnjq"
+      ]
+    },
+    {
+      "name": "ТОЗ-34",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 100,
+      "ids": [
+        "g4mz5"
+      ]
+    },
+    {
+      "name": "M1014",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 101,
+      "ids": [
+        "ly2m1"
+      ]
+    },
+    {
+      "name": "МР-133",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 102,
+      "ids": [
+        "y32v3"
+      ],
+      "aliases": [
+        "MP-133"
+      ]
+    },
+    {
+      "name": "ТОЗ-55",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 103,
+      "ids": [
+        "rw2yy"
+      ]
+    },
+    {
+      "name": "Franchi SPAS-12",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 104,
+      "ids": [
+        "zz2vm"
+      ]
+    },
+    {
+      "name": "Сайга-12К",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 105,
+      "ids": [
+        "5ln7q"
+      ]
+    },
+    {
+      "name": "МР-153",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 106,
+      "ids": [
+        "y32o3"
+      ],
+      "aliases": [
+        "MP-153"
+      ]
+    },
+    {
+      "name": "ТОЗ-57",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 107,
+      "ids": [
+        "0r2my"
+      ]
+    },
+    {
+      "name": "Franchi SPAS-15",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 108,
+      "ids": [
+        "3gnk5"
+      ]
+    },
+    {
+      "name": "Сайга-12",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 109,
+      "ids": [
+        "1r762"
+      ]
+    },
+    {
+      "name": "МР-155 Ultima",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 110,
+      "ids": [
+        "9692y"
+      ],
+      "aliases": [
+        "MP-155 Ultima"
+      ]
+    },
+    {
+      "name": "ТОЗ-84",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 111,
+      "ids": [
+        "6w620"
+      ]
+    },
+    {
+      "name": "Protecta",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 112,
+      "ids": [
+        "4qn2o"
+      ]
+    },
+    {
+      "name": "АЕК-965",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 113,
+      "ids": [
+        "7ln2j"
+      ]
+    },
+    {
+      "name": "КС-23",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 114,
+      "ids": [
+        "2on45"
+      ]
+    },
+    {
+      "name": "ПМ",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 115,
+      "ids": [
+        "1r7dr"
+      ]
+    },
+    {
+      "name": "ТТ",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 116,
+      "ids": [
+        "g4m0n"
+      ]
+    },
+    {
+      "name": "Mauser C96",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 117,
+      "ids": [
+        "5lngo"
+      ]
+    },
+    {
+      "name": "Форт-12",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 118,
+      "ids": [
+        "1r77r"
+      ]
+    },
+    {
+      "name": "Walther P99",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 119,
+      "ids": [
+        "g4mmn"
+      ]
+    },
+    {
+      "name": "Browning Hi-Power",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 120,
+      "ids": [
+        "zz2lk"
+      ]
+    },
+    {
+      "name": "Beretta 92FS",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 121,
+      "ids": [
+        "g4mvn"
+      ]
+    },
+    {
+      "name": "Поношенный Colt Python",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 122,
+      "ids": [
+        "j5ovl"
+      ]
+    },
+    {
+      "name": "SW1911",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 123,
+      "ids": [
+        "zz25k"
+      ]
+    },
+    {
+      "name": "Glock 17",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 124,
+      "ids": [
+        "5ln9o"
+      ]
+    },
+    {
+      "name": "Beretta 93R",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 125,
+      "ids": [
+        "y32j0"
+      ]
+    },
+    {
+      "name": "Colt Python",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 126,
+      "ids": [
+        "knmgj"
+      ]
+    },
+    {
+      "name": "Desert Eagle Mark VII",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 127,
+      "ids": [
+        "ly2v2"
+      ]
+    },
+    {
+      "name": "ОЦ-33 «Пернач»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 128,
+      "ids": [
+        "4qn6j"
+      ]
+    },
+    {
+      "name": "РШ-12",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 129,
+      "ids": [
+        "ly2z2"
+      ]
+    },
+    {
+      "name": "Desert Eagle Mark XIX",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 130,
+      "ids": [
+        "y32z0"
+      ]
+    },
+    {
+      "name": "SIG Sauer P320",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 131,
+      "ids": [
+        "m0m5k"
+      ]
+    },
+    {
+      "name": "Изделие 6Х4",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 132,
+      "ids": [
+        "1rj7r"
+      ]
+    },
+    {
+      "name": "Нож 6Х9",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 133,
+      "ids": [
+        "rwzzz"
+      ]
+    },
+    {
+      "name": "Охотничий нож",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 134,
+      "ids": [
+        "96w9q"
+      ]
+    },
+    {
+      "name": "Тактический нож Ka-Bar BKR3",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 135,
+      "ids": [
+        "dmvog"
+      ]
+    },
+    {
+      "name": "Охотничий мачете",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 136,
+      "ids": [
+        "lyv22"
+      ]
+    },
+    {
+      "name": "Мачете Survival SP8 Ontario",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 137,
+      "ids": [
+        "6wz6n"
+      ]
+    },
+    {
+      "name": "Кукри",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 138,
+      "ids": [
+        "4q1nj"
+      ]
+    },
+    {
+      "name": "КО-1",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 139,
+      "ids": [
+        "wj67z"
+      ]
+    },
+    {
+      "name": "Молоток",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 140,
+      "ids": [
+        "ok9m5"
+      ]
+    },
+    {
+      "name": "Glock Feldmesser 78",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 141,
+      "ids": [
+        "5lgno"
+      ]
+    },
+    {
+      "name": "Монтировка",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 142,
+      "ids": [
+        "g4vmn"
+      ]
+    },
+    {
+      "name": "ОЦ-04",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 143,
+      "ids": [
+        "zzl2k"
+      ]
+    },
+    {
+      "name": "Штык-нож M9",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 144,
+      "ids": [
+        "p613d"
+      ]
+    },
+    {
+      "name": "«Антитеррор»",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 145,
+      "ids": [
+        "knvwj"
+      ]
+    },
+    {
+      "name": "Кувалда",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 146,
+      "ids": [
+        "y3jp0"
+      ]
+    },
+    {
+      "name": "Тактическая катана",
+      "reason": "barter",
+      "group": "Оружие",
+      "source_row": 147,
+      "ids": [
+        "j5v6l"
+      ]
+    },
+    {
+      "name": "Куртка с бронежилетом",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 148,
+      "ids": [
+        "4ql2r",
+        "m062y"
+      ]
+    },
+    {
+      "name": "Охотничий плащ",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 149,
+      "ids": [
+        "dmgqj"
+      ]
+    },
+    {
+      "name": "Тяжелый бронекостюм «Громила»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 150,
+      "ids": [
+        "y352k"
+      ],
+      "aliases": [
+        "Tяжелый бронекостюм «Громила»"
+      ]
+    },
+    {
+      "name": "Тяжелый бронекостюм «Восход»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 151,
+      "ids": [
+        "5lrn1"
+      ]
+    },
+    {
+      "name": "Костюм «Скаут»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 152,
+      "ids": [
+        "6w06p"
+      ]
+    },
+    {
+      "name": "Костюм «Псарь»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 153,
+      "ids": [
+        "7lmn6"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Комбат-5М»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 154,
+      "ids": [
+        "p6m3w"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Червь»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 155,
+      "ids": [
+        "vj12r"
+      ]
+    },
+    {
+      "name": "Костюм «Траппер»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 156,
+      "ids": [
+        "7lmr6"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Страйкер»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 157,
+      "ids": [
+        "96n9l"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Ворса»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 158,
+      "ids": [
+        "2oqdl"
+      ]
+    },
+    {
+      "name": "Экзоброня «Масть»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 159,
+      "ids": [
+        "6w0zp"
+      ]
+    },
+    {
+      "name": "Экзоброня «Самсон»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 160,
+      "ids": [
+        "7lm56"
+      ]
+    },
+    {
+      "name": "Экзоброня «Туз»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 161,
+      "ids": [
+        "zzjk2"
+      ]
+    },
+    {
+      "name": "Экзоброня «Мул»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 162,
+      "ids": [
+        "g43k0"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Гоплит»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 163,
+      "ids": [
+        "3g6rl"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Ош»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 164,
+      "ids": [
+        "dmgvj"
+      ]
+    },
+    {
+      "name": "Тяжелый бронекостюм «Легионер»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 165,
+      "ids": [
+        "wjg62"
+      ]
+    },
+    {
+      "name": "Экзоброня «Егерь»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 166,
+      "ids": [
+        "2oqll"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Центурион»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 167,
+      "ids": [
+        "4ql1r"
+      ]
+    },
+    {
+      "name": "Экзоброня «Зверобой»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 168,
+      "ids": [
+        "wj49p"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Авангард»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 169,
+      "ids": [
+        "0rn7d"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Прометей»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 170,
+      "ids": [
+        "y3q3o"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Ронин»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 171,
+      "ids": [
+        "6wgwy"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Храмовник»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 172,
+      "ids": [
+        "1rpr1"
+      ]
+    },
+    {
+      "name": "Сверхтяжелый бронекостюм «Апостол»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 173,
+      "ids": [
+        "ly3kj"
+      ]
+    },
+    {
+      "name": "Сверхтяжелый бронекостюм «Вождь»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 174,
+      "ids": [
+        "g4310"
+      ]
+    },
+    {
+      "name": "Сверхтяжелый бронекостюм «Гранит»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 175,
+      "ids": [
+        "1rpl6"
+      ]
+    },
+    {
+      "name": "Сверхтяжелый бронекостюм «Рейтар»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 176,
+      "ids": [
+        "96yz0"
+      ]
+    },
+    {
+      "name": "Костюм «Горка-3»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 177,
+      "ids": [
+        "rwnrv"
+      ]
+    },
+    {
+      "name": "Костюм АО-2 «Странник»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 178,
+      "ids": [
+        "j5kv0"
+      ]
+    },
+    {
+      "name": "Костюм «Аврора» с противогазом",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 179,
+      "ids": [
+        "j5ko0"
+      ]
+    },
+    {
+      "name": "Бандитский костюм с противогазом",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 180,
+      "ids": [
+        "m06my"
+      ]
+    },
+    {
+      "name": "Костюм АО-3 «Искатель»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 181,
+      "ids": [
+        "lyjvk"
+      ]
+    },
+    {
+      "name": "Костюм «Грибник»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 182,
+      "ids": [
+        "rwn2v"
+      ]
+    },
+    {
+      "name": "Костюм «Клептоман»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 183,
+      "ids": [
+        "n4rm1"
+      ]
+    },
+    {
+      "name": "УКАЗ АО-4 «Рейдер»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 184,
+      "ids": [
+        "p6m1w"
+      ]
+    },
+    {
+      "name": "Костюм «Сокол»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 185,
+      "ids": [
+        "knqvy"
+      ]
+    },
+    {
+      "name": "Костюм «Пересмешник»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 186,
+      "ids": [
+        "qjogj"
+      ]
+    },
+    {
+      "name": "УКАЗ АО-5 «Пилигрим»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 187,
+      "ids": [
+        "vj14r"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Скиф-2м»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 188,
+      "ids": [
+        "zzyly"
+      ]
+    },
+    {
+      "name": "УКАЗ АО-6 «Кочевник»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 189,
+      "ids": [
+        "5l1yg"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Скиф-4»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 190,
+      "ids": [
+        "y35jk"
+      ]
+    },
+    {
+      "name": "Бронекостюм «Скиф-5»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 191,
+      "ids": [
+        "m06k2"
+      ]
+    },
+    {
+      "name": "Экзоброня «Гончий»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 192,
+      "ids": [
+        "rwgmg"
+      ]
+    },
+    {
+      "name": "Экзоброня «Каратель»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 193,
+      "ids": [
+        "m034j"
+      ]
+    },
+    {
+      "name": "Экзоброня «Миссионер»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 194,
+      "ids": [
+        "96y6z"
+      ]
+    },
+    {
+      "name": "Экзоброня «Следак»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 195,
+      "ids": [
+        "zzjzn"
+      ]
+    },
+    {
+      "name": "Старый ОЗК",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 196,
+      "ids": [
+        "0r439"
+      ]
+    },
+    {
+      "name": "ИП-4м",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 197,
+      "ids": [
+        "wjgo2"
+      ]
+    },
+    {
+      "name": "Бандитский костюм с баллонами",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 198,
+      "ids": [
+        "ok0m6"
+      ]
+    },
+    {
+      "name": "КИМ-99 «Янтарь»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 199,
+      "ids": [
+        "wjg72"
+      ]
+    },
+    {
+      "name": "КИМ-99М «Малахит»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 200,
+      "ids": [
+        "4qlnr"
+      ]
+    },
+    {
+      "name": "Комбинезон «Уран»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 201,
+      "ids": [
+        "g4ym6"
+      ]
+    },
+    {
+      "name": "Комбинезон «Жнец»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 202,
+      "ids": [
+        "zzy2y"
+      ]
+    },
+    {
+      "name": "Комбинезон «Сатурн»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 203,
+      "ids": [
+        "2ovr0"
+      ]
+    },
+    {
+      "name": "Рюкзак «Хелбой»",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 204,
+      "ids": [
+        "l332"
+      ]
+    },
+    {
+      "name": "Вещмешок",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 205,
+      "ids": [
+        "29o6"
+      ]
+    },
+    {
+      "name": "Сумка-трансформер",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 206,
+      "ids": [
+        "jmp6"
+      ]
+    },
+    {
+      "name": "Рюкзак «Хелбой-У»",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 207,
+      "ids": [
+        "n339"
+      ]
+    },
+    {
+      "name": "Рюкзак Errand Junior",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 208,
+      "ids": [
+        "12r1"
+      ]
+    },
+    {
+      "name": "Спортивная сумка",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 209,
+      "ids": [
+        "odq0"
+      ]
+    },
+    {
+      "name": "Рюкзак NPA",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 210,
+      "ids": [
+        "nv43"
+      ]
+    },
+    {
+      "name": "Рюкзак MBSS",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 211,
+      "ids": [
+        "wwjo"
+      ]
+    },
+    {
+      "name": "Поясная сумка PROTECT 3B",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 212,
+      "ids": [
+        "nv63"
+      ]
+    },
+    {
+      "name": "Ягдташ",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 213,
+      "ids": [
+        "0ndk"
+      ]
+    },
+    {
+      "name": "Штурмовой рюкзак Tri-Zip",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 214,
+      "ids": [
+        "lny1"
+      ]
+    },
+    {
+      "name": "Подсумок Black Eagle B-33",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 215,
+      "ids": [
+        "p2k2"
+      ]
+    },
+    {
+      "name": "Рюкзак «Гроб»",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 216,
+      "ids": [
+        "p262"
+      ]
+    },
+    {
+      "name": "Советский походный рюкзак",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 217,
+      "ids": [
+        "glnp"
+      ]
+    },
+    {
+      "name": "Разгрузка Black Eagle Y-73",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 218,
+      "ids": [
+        "vyqd"
+      ]
+    },
+    {
+      "name": "Рюкзак Secret Valley 35",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 219,
+      "ids": [
+        "zq3n"
+      ]
+    },
+    {
+      "name": "Разгрузка ADR-WRBT",
+      "reason": "barter",
+      "group": "Рюкзаки и сумки",
+      "source_row": 220,
+      "ids": [
+        "dkln"
+      ]
+    },
+    {
+      "name": "Контейнер «Берлога-4»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 221,
+      "ids": [
+        "w4wz"
+      ]
+    },
+    {
+      "name": "Контейнер «Бидон»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 222,
+      "ids": [
+        "v6y7"
+      ]
+    },
+    {
+      "name": "Контейнер «Кокон»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 223,
+      "ids": [
+        "9y4q"
+      ]
+    },
+    {
+      "name": "Контейнер «Добытчик»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 224,
+      "ids": [
+        "q194"
+      ]
+    },
+    {
+      "name": "Контейнер «КЗС-1У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 225,
+      "ids": [
+        "yqq0"
+      ]
+    },
+    {
+      "name": "Контейнер «Берлога-4У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 226,
+      "ids": [
+        "l3n2"
+      ]
+    },
+    {
+      "name": "Контейнер «Бидон-У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 227,
+      "ids": [
+        "6g5n"
+      ]
+    },
+    {
+      "name": "Контейнер «Кокон-У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 228,
+      "ids": [
+        "yqk0"
+      ]
+    },
+    {
+      "name": "Контейнер «Берлога-6»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 229,
+      "ids": [
+        "g35n"
+      ]
+    },
+    {
+      "name": "Контейнер «Улей»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 230,
+      "ids": [
+        "p92d"
+      ]
+    },
+    {
+      "name": "Контейнер «КЗС-2»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 231,
+      "ids": [
+        "j33l"
+      ]
+    },
+    {
+      "name": "Контейнер «Берлога-5»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 232,
+      "ids": [
+        "d3kg"
+      ]
+    },
+    {
+      "name": "Контейнер «Кега»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 233,
+      "ids": [
+        "zj1k"
+      ]
+    },
+    {
+      "name": "Контейнер «Сота»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 234,
+      "ids": [
+        "k3oj"
+      ]
+    },
+    {
+      "name": "Контейнер «КЗС-2У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 235,
+      "ids": [
+        "o335"
+      ]
+    },
+    {
+      "name": "Контейнер «Берлога-5У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 236,
+      "ids": [
+        "9ygq"
+      ]
+    },
+    {
+      "name": "Контейнер «Кега-РС»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 237
+    },
+    {
+      "name": "Контейнер «Сота-У»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 238,
+      "ids": [
+        "o3d5"
+      ]
+    },
+    {
+      "name": "Контейнер «КЗС-М»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 239,
+      "ids": [
+        "2vvv"
+      ]
+    },
+    {
+      "name": "Контейнер «Бочонок»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 240,
+      "ids": [
+        "rgoz"
+      ]
+    },
+    {
+      "name": "Контейнер «КЗС-МУ»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 241,
+      "ids": [
+        "1p2r"
+      ]
+    },
+    {
+      "name": "Контейнер «КСМ»",
+      "reason": "barter",
+      "group": "Контейнеры",
+      "source_row": 242,
+      "ids": [
+        "j3ml"
+      ]
+    },
+    {
+      "name": "Костюм «Аврора-Б»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 243,
+      "ids": [
+        "lyj2k"
+      ]
+    },
+    {
+      "name": "Комбинезон «Навигатор»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 244,
+      "ids": [
+        "7lzl7"
+      ]
+    },
+    {
+      "name": "Комбинезон «Орион»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 245,
+      "ids": [
+        "5l1l0"
+      ]
+    },
+    {
+      "name": "Комбинезон «Ковчег»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 246,
+      "ids": [
+        "g434p"
+      ]
+    },
+    {
+      "name": "Комбинезон «Пересвет»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 247,
+      "ids": [
+        "wj4lp"
+      ]
+    },
+    {
+      "name": "Экзоброня «Антарес»",
+      "reason": "barter",
+      "group": "Броня",
+      "source_row": 248,
+      "ids": [
+        "ly3w1"
+      ]
+    },
+    {
+      "name": "АКС-9 «Горностай»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 2,
+      "ids": [
+        "7lrj3"
+      ]
+    },
+    {
+      "name": "ОЦ-14-1А «Тор»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 3,
+      "ids": [
+        "2ody0"
+      ]
+    },
+    {
+      "name": "PSA PA 10 «Такт»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 4,
+      "ids": [
+        "3grwz"
+      ]
+    },
+    {
+      "name": "АК-9М «Койот»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 5,
+      "ids": [
+        "1rdk6"
+      ]
+    },
+    {
+      "name": "АЕК-973 «Марс»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 6,
+      "ids": [
+        "6wr0j"
+      ]
+    },
+    {
+      "name": "PSA PA 10 «Ритм»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 7,
+      "ids": [
+        "96mn0"
+      ]
+    },
+    {
+      "name": "АСМ «Сервал»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 8,
+      "ids": [
+        "wjowd"
+      ]
+    },
+    {
+      "name": "А-762 «Арес»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 9,
+      "ids": [
+        "5ldz4"
+      ]
+    },
+    {
+      "name": "PSA 20 STR «Пульс»",
+      "reason": "session_reward",
+      "group": "Штурмовые винтовки",
+      "source_row": 10,
+      "ids": [
+        "y37kw"
+      ]
+    },
+    {
+      "name": "6П62 «Малыш»",
+      "reason": "session_reward",
+      "group": "Пулемёты",
+      "source_row": 11,
+      "ids": [
+        "4qnzl"
+      ]
+    },
+    {
+      "name": "Highest Power",
+      "reason": "session_reward",
+      "group": "Пистолеты",
+      "source_row": 12,
+      "ids": [
+        "0r2qk"
+      ]
+    },
+    {
+      "name": "Smesson",
+      "reason": "session_reward",
+      "group": "Пистолеты",
+      "source_row": 13,
+      "ids": [
+        "m0mvk"
+      ],
+      "aliases": [
+        "«Смессон»"
+      ]
+    },
+    {
+      "name": "Big Bill",
+      "reason": "session_reward",
+      "group": "Пистолеты",
+      "source_row": 14,
+      "ids": [
+        "ok9p6"
+      ],
+      "aliases": [
+        "«Большой Билл»"
+      ]
+    },
+    {
+      "name": "Прицел коллиматорный BSA Reflex",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjp5o"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 8,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/wjp5o.json"
+    },
+    {
+      "name": "Прицел коллиматорный DOTSAT",
+      "reason": "barter_attachment",
+      "ids": [
+        "1rv51"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 9,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/1rv51.json"
+    },
+    {
+      "name": "Прицел коллиматорный EoTech",
+      "reason": "barter_attachment",
+      "ids": [
+        "1rvg1"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 10,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/1rvg1.json"
+    },
+    {
+      "name": "Прицел коллиматорный EoTech",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4gdp"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 11,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/g4gdp.json"
+    },
+    {
+      "name": "Прицел коллиматорный LaRue",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lvw0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 12,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/5lvw0.json"
+    },
+    {
+      "name": "Прицел коллиматорный Micro",
+      "reason": "barter_attachment",
+      "ids": [
+        "96vjz"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 13,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/96vjz.json"
+    },
+    {
+      "name": "Прицел коллиматорный Sig Sauer",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6ld2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 14,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/p6ld2.json"
+    },
+    {
+      "name": "Прицел коллиматорный Trijicon",
+      "reason": "barter_attachment",
+      "ids": [
+        "n4qd3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 15,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/n4qd3.json"
+    },
+    {
+      "name": "Прицел коллиматорный Trijicon",
+      "reason": "barter_attachment",
+      "ids": [
+        "okj20"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 16,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/okj20.json"
+    },
+    {
+      "name": "Прицел коллиматорный Trijicon",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzp4n"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 17,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/zzp4n.json"
+    },
+    {
+      "name": "Прицел коллиматорный Vortex",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rv11"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 18,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/0rv11.json"
+    },
+    {
+      "name": "Прицел коллиматорный Vortex",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0kd7"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 19,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/m0kd7.json"
+    },
+    {
+      "name": "Прицел коллиматорный «Bering OPTICS»",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly4d1"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 20,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/ly4d1.json"
+    },
+    {
+      "name": "Прицел коллиматорный «Валдай»",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qvyn"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 21,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/4qvyn.json"
+    },
+    {
+      "name": "Прицел коллиматорный «Кобра»",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzpyn"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 22,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/zzpyn.json"
+    },
+    {
+      "name": "Прицел коллиматорный «Обзор»",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4gyp"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 23,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/g4gyp.json"
+    },
+    {
+      "name": "Прицел коллиматорный «ПК-АС»",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lvr0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 24,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/5lvr0.json"
+    },
+    {
+      "name": "Прицел оптический 1П77",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lvpo"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 25,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/5lvpo.json"
+    },
+    {
+      "name": "Прицел оптический Elcan",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4gon"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 26,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/g4gon.json"
+    },
+    {
+      "name": "Прицел оптический Elcan",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjrk4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 27,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/qjrk4.json"
+    },
+    {
+      "name": "Прицел оптический Elcan M145",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qv6j"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 28,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/4qv6j.json"
+    },
+    {
+      "name": "Прицел оптический Leupold",
+      "reason": "barter_attachment",
+      "ids": [
+        "1rvqr"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 29,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/1rvqr.json"
+    },
+    {
+      "name": "Прицел оптический SUSAT",
+      "reason": "barter_attachment",
+      "ids": [
+        "96v5q"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 30,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/96v5q.json"
+    },
+    {
+      "name": "Прицел оптический Trijicon AccuPoint",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3pz0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 31,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/y3pz0.json"
+    },
+    {
+      "name": "Прицел оптический Trijicon ACOG",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjp1z"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 32,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/wjp1z.json"
+    },
+    {
+      "name": "Прицел оптический Trijicon ACOG",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzp5k"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 33,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/zzp5k.json"
+    },
+    {
+      "name": "Прицел оптический Trijicon ACOG 2x40",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rvkk"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 34,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/0rvkk.json"
+    },
+    {
+      "name": "Прицел оптический «Азимут»",
+      "reason": "barter_attachment",
+      "ids": [
+        "okjw5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 35,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/okjw5.json"
+    },
+    {
+      "name": "Прицел оптический «Апогей»",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0k5k"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 36,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/m0k5k.json"
+    },
+    {
+      "name": "Прицел оптический «Тюльпан»",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjrw4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 37,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/qjrw4.json"
+    },
+    {
+      "name": "Прицел оптический Барс",
+      "reason": "barter_attachment",
+      "ids": [
+        "j561l"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 38,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/j561l.json"
+    },
+    {
+      "name": "Прицел оптический Пилад 3.5х20",
+      "reason": "barter_attachment",
+      "ids": [
+        "j562l"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 39,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/j562l.json"
+    },
+    {
+      "name": "Прицел оптический ПОСП",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3pm0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 40,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/y3pm0.json"
+    },
+    {
+      "name": "Прицел оптический ПСО",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qvpj"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 41,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/4qvpj.json"
+    },
+    {
+      "name": "Прицел оптический ПСО",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzp9k"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 42,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/zzp9k.json"
+    },
+    {
+      "name": "Прицел оптический ПУ для СВТ",
+      "reason": "barter_attachment",
+      "ids": [
+        "knw9j"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 43,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/knw9j.json"
+    },
+    {
+      "name": "Прицел оптический ПУ на боковой кронштейн",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjprz"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 44,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/wjprz.json"
+    },
+    {
+      "name": "Прицел широкоугольный «Ракурс»",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4g2n"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 45,
+      "source_category": "Прицелы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/collimator_sights/g4g2n.json"
+    },
+    {
+      "name": "3 Port Mini Compensator",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3m3w"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 46,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/y3m3w.json"
+    },
+    {
+      "name": "AlienTech 5.56",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly1yq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 47,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/ly1yq.json"
+    },
+    {
+      "name": "Bulletec ST-6012",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw4jl"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 48,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/rw4jl.json"
+    },
+    {
+      "name": "CMMG SV Brake 7.62x51",
+      "reason": "barter_attachment",
+      "ids": [
+        "vjlng"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 49,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/vjlng.json"
+    },
+    {
+      "name": "Custom Guns Doncaster",
+      "reason": "barter_attachment",
+      "ids": [
+        "3gpok"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 50,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/3gpok.json"
+    },
+    {
+      "name": "Diamondhead Compensator",
+      "reason": "barter_attachment",
+      "ids": [
+        "1r3rq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 51,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/1r3rq.json"
+    },
+    {
+      "name": "GE-OCTO Gunethics",
+      "reason": "barter_attachment",
+      "ids": [
+        "7lp7r"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 52,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/7lp7r.json"
+    },
+    {
+      "name": "Hera Arms CC Compensator",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz9z9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 53,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/zz9z9.json"
+    },
+    {
+      "name": "Hi-Point Razor",
+      "reason": "barter_attachment",
+      "ids": [
+        "3gp4k"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 54,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/3gp4k.json"
+    },
+    {
+      "name": "HK BLITZ 5.56",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6yj5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 55,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/p6yj5.json"
+    },
+    {
+      "name": "Jmac Customs RDC 4C 5.45",
+      "reason": "barter_attachment",
+      "ids": [
+        "j5204"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 56,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/j5204.json"
+    },
+    {
+      "name": "Jmac Customs RDC 4C 7.62",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw4ml"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 57,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/rw4ml.json"
+    },
+    {
+      "name": "Keeno Arms SHREWD 7.62x51",
+      "reason": "barter_attachment",
+      "ids": [
+        "dm2r9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 58,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/dm2r9.json"
+    },
+    {
+      "name": "MICRO BADGER",
+      "reason": "barter_attachment",
+      "ids": [
+        "2o7rm"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 59,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/2o7rm.json"
+    },
+    {
+      "name": "Odin Works ATLAS 7.62x51",
+      "reason": "barter_attachment",
+      "ids": [
+        "ok5l4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 60,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/ok5l4.json"
+    },
+    {
+      "name": "Precision Armament M11 Severe Duty 7.62x51",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rp0r"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 61,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/0rp0r.json"
+    },
+    {
+      "name": "PWS CQB 74",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjw09"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 62,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/qjw09.json"
+    },
+    {
+      "name": "Resistance Armament Compensator",
+      "reason": "barter_attachment",
+      "ids": [
+        "g424g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 63,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/g424g.json"
+    },
+    {
+      "name": "SIG Sauer SRD762Ti",
+      "reason": "barter_attachment",
+      "ids": [
+        "j52n4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 64,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/j52n4.json"
+    },
+    {
+      "name": "Spikes Tactical Dynacomp",
+      "reason": "barter_attachment",
+      "ids": [
+        "n4zjw"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 65,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/n4zjw.json"
+    },
+    {
+      "name": "SPVV 7.62",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6yv5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 66,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/p6yv5.json"
+    },
+    {
+      "name": "SRVV MBR Jet",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0g4r"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 67,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/m0g4r.json"
+    },
+    {
+      "name": "SureFire Pro Comp 7.62x51",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0grr"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 68,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/m0grr.json"
+    },
+    {
+      "name": "Venom Tactical Antidote",
+      "reason": "barter_attachment",
+      "ids": [
+        "vjlog"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 69,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/vjlog.json"
+    },
+    {
+      "name": "VG6 EPSILON 556 Muzzle Brake",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjrjd"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 70,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/wjrjd.json"
+    },
+    {
+      "name": "VG6 EPSILON 762 Muzzle Brake",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qpql"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 71,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/4qpql.json"
+    },
+    {
+      "name": "VR-09",
+      "reason": "barter_attachment",
+      "ids": [
+        "2o71m"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 72,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/2o71m.json"
+    },
+    {
+      "name": "АКМЛ",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly10q"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 73,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/ly10q.json"
+    },
+    {
+      "name": "Глушитель KAC Style QD",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qpol"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 74,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/4qpol.json"
+    },
+    {
+      "name": "Глушитель Osprey",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz9k9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 75,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/zz9k9.json"
+    },
+    {
+      "name": "Глушитель SCAR-SD",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpy4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 76,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/5lpy4.json"
+    },
+    {
+      "name": "Глушитель SUPRA K-8 С.К.О.С.",
+      "reason": "barter_attachment",
+      "ids": [
+        "g42kg"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 77,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/g42kg.json"
+    },
+    {
+      "name": "Глушитель SureFire SOCOM556-RC2",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly1kq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 78,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/ly1kq.json"
+    },
+    {
+      "name": "Глушитель АТГ",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3mnw"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 79,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/y3mnw.json"
+    },
+    {
+      "name": "Глушитель АШ-12/МЦ-558",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjwq9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 80,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/qjwq9.json"
+    },
+    {
+      "name": "Глушитель для ОЦ-14 «Гроза»",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjrld"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 81,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/wjrld.json"
+    },
+    {
+      "name": "ДТК «Вихрь»",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz939"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 82,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/zz939.json"
+    },
+    {
+      "name": "ДТК «Косой»",
+      "reason": "barter_attachment",
+      "ids": [
+        "g42ng"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 83,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/g42ng.json"
+    },
+    {
+      "name": "ДТК АШ-12",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qpkl"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 84,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/4qpkl.json"
+    },
+    {
+      "name": "ДТК Цитадель 5.45",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3m4w"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 85,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/y3m4w.json"
+    },
+    {
+      "name": "ДТК-1",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lp54"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 86,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/5lp54.json"
+    },
+    {
+      "name": "ДТК-2",
+      "reason": "barter_attachment",
+      "ids": [
+        "kn9r3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 87,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/kn9r3.json"
+    },
+    {
+      "name": "Имкас ПСУЗВ–11ТМ.12",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qp7l"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 88,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/4qp7l.json"
+    },
+    {
+      "name": "ПБС-1",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rp9r"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 89,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/0rp9r.json"
+    },
+    {
+      "name": "ПБС-4",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpo4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 90,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/5lpo4.json"
+    },
+    {
+      "name": "Пламегаситель AKademia Тьма",
+      "reason": "barter_attachment",
+      "ids": [
+        "1r39q"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 91,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/1r39q.json"
+    },
+    {
+      "name": "Пламегаситель Lantac BMD",
+      "reason": "barter_attachment",
+      "ids": [
+        "j5254"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 92,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/j5254.json"
+    },
+    {
+      "name": "Пламегаситель Lantac Dragon 7.62",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjwj9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 93,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/qjwj9.json"
+    },
+    {
+      "name": "Пламегаситель LoneWolf",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpl4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 94,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/5lpl4.json"
+    },
+    {
+      "name": "Пламегаситель Noveske KX3",
+      "reason": "barter_attachment",
+      "ids": [
+        "96p6w"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 95,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/96p6w.json"
+    },
+    {
+      "name": "Рукоятка для ОЦ-14 «Гроза»",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3po3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 96,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/y3po3.json"
+    },
+    {
+      "name": "Удлиненный ствол 9 мм",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjr3d"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 97,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/wjr3d.json"
+    },
+    {
+      "name": "Удлиненный ствол D-Eagle VII",
+      "reason": "barter_attachment",
+      "ids": [
+        "ok5z4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 98,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/ok5z4.json"
+    },
+    {
+      "name": "Удлиненный ствол D-Eagle XIX",
+      "reason": "barter_attachment",
+      "ids": [
+        "6wpo6"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 99,
+      "source_category": "Надульники, глушители, стволы",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/barrel/6wpo6.json"
+    },
+    {
+      "name": "FX PTKB FAB Defense",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0kz2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 100,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/m0kz2.json"
+    },
+    {
+      "name": "Magpul RVG",
+      "reason": "barter_attachment",
+      "ids": [
+        "okjym"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 101,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/okjym.json"
+    },
+    {
+      "name": "Вертикальная рукоятка ANG4",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4gj5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 102,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/g4gj5.json"
+    },
+    {
+      "name": "Вертикальная рукоятка Tapco",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw0ky"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 103,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/rw0ky.json"
+    },
+    {
+      "name": "РК-0",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6lw4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 104,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/p6lw4.json"
+    },
+    {
+      "name": "РК-1",
+      "reason": "barter_attachment",
+      "ids": [
+        "vjpmp"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 105,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/vjpmp.json"
+    },
+    {
+      "name": "РК-5",
+      "reason": "barter_attachment",
+      "ids": [
+        "n4q52"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 106,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/n4q52.json"
+    },
+    {
+      "name": "Рукоять переноса огня FMA DARK EARTH",
+      "reason": "barter_attachment",
+      "ids": [
+        "j569g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 107,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/j569g.json"
+    },
+    {
+      "name": "Тактическая рукоятка FMA TD Grip",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly4go"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 108,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/ly4go.json"
+    },
+    {
+      "name": "Тактическая рукоятка Fortis SHIFT Vertical, черная",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjr43"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 109,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/qjr43.json"
+    },
+    {
+      "name": "Тактическая рукоятка KAC Vertical Foregrip",
+      "reason": "barter_attachment",
+      "ids": [
+        "96v0y"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 110,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/96v0y.json"
+    },
+    {
+      "name": "Тактическая рукоятка Magpul AFG",
+      "reason": "barter_attachment",
+      "ids": [
+        "1rvm2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 111,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/1rvm2.json"
+    },
+    {
+      "name": "Тактическая рукоятка Viking Tactics UVG",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rvyy"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 112,
+      "source_category": "Рукоятки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/handgrips/0rvyy.json"
+    },
+    {
+      "name": "Барабанный магазин G3/M1A",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6yr4"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 113,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/p6yr4.json"
+    },
+    {
+      "name": "Барабанный магазин MPX",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz97m"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 114,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/zz97m.json"
+    },
+    {
+      "name": "Барабанный магазин X-5",
+      "reason": "barter_attachment",
+      "ids": [
+        "kn9lp"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 115,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/kn9lp.json"
+    },
+    {
+      "name": "Барабанный магазин Сайга-12",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz92m"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 116,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/zz92m.json"
+    },
+    {
+      "name": "Магазин 5.45",
+      "reason": "barter_attachment",
+      "ids": [
+        "wjr63"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 117,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/wjr63.json"
+    },
+    {
+      "name": "Магазин 5.45 PMAG, черный",
+      "reason": "barter_attachment",
+      "ids": [
+        "ok59m"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 118,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/ok59m.json"
+    },
+    {
+      "name": "Магазин 5.45 «Вафля»",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjwk3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 119,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/qjwk3.json"
+    },
+    {
+      "name": "Магазин 5.45 бакелитовый",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpgq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 120,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/5lpgq.json"
+    },
+    {
+      "name": "Магазин 5.45 пластиковый",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3mj3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 121,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/y3mj3.json"
+    },
+    {
+      "name": "Магазин 5.56 NATO PMAG, черный",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz96m"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 122,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/zz96m.json"
+    },
+    {
+      "name": "Магазин 5.56 NATO STANAG",
+      "reason": "barter_attachment",
+      "ids": [
+        "1r362"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 123,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/1r362.json"
+    },
+    {
+      "name": "Магазин 5.56 NATO STANAG",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpdq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 124,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/5lpdq.json"
+    },
+    {
+      "name": "Магазин 5.56 NATO STANAG",
+      "reason": "barter_attachment",
+      "ids": [
+        "96p2y"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 125,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/96p2y.json"
+    },
+    {
+      "name": "Магазин 5.56 NATO STANAG",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3m73"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 126,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/y3m73.json"
+    },
+    {
+      "name": "Магазин 5.56 Pufgun, черный",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rp3y"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 127,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/0rp3y.json"
+    },
+    {
+      "name": "Магазин 7.62 бакелитовый",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0gv2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 128,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/m0gv2.json"
+    },
+    {
+      "name": "Магазин 7.62 пластиковый",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rpqy"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 129,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/0rpqy.json"
+    },
+    {
+      "name": "Магазин EMAG",
+      "reason": "barter_attachment",
+      "ids": [
+        "dm2q2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 130,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/dm2q2.json"
+    },
+    {
+      "name": "Магазин MAG SG545",
+      "reason": "barter_attachment",
+      "ids": [
+        "j521g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 131,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/j521g.json"
+    },
+    {
+      "name": "Магазин Magpul PMAG 7.62x39",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw4qy"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 132,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/rw4qy.json"
+    },
+    {
+      "name": "Магазин PMAG GEN2 M2 MOE",
+      "reason": "barter_attachment",
+      "ids": [
+        "96pmy"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 133,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/96pmy.json"
+    },
+    {
+      "name": "Магазин АКМ десантный",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly1zo"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 134,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/ly1zo.json"
+    },
+    {
+      "name": "Магазин эргономичный для ВСС/Вал",
+      "reason": "barter_attachment",
+      "ids": [
+        "qjwg3"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 135,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/qjwg3.json"
+    },
+    {
+      "name": "Увеличенный магазин Beretta",
+      "reason": "barter_attachment",
+      "ids": [
+        "n4zp2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 136,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/n4zp2.json"
+    },
+    {
+      "name": "Увеличенный магазин Browning",
+      "reason": "barter_attachment",
+      "ids": [
+        "m0g22"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 137,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/m0g22.json"
+    },
+    {
+      "name": "Увеличенный магазин Colt",
+      "reason": "barter_attachment",
+      "ids": [
+        "ok5vm"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 138,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/ok5vm.json"
+    },
+    {
+      "name": "Увеличенный магазин «Кобра»",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly1vo"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 139,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/ly1vo.json"
+    },
+    {
+      "name": "Увеличенный магазин АШ-12",
+      "reason": "barter_attachment",
+      "ids": [
+        "4qp6o"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 140,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/4qp6o.json"
+    },
+    {
+      "name": "Увеличенный магазин для ВСС/Вал",
+      "reason": "barter_attachment",
+      "ids": [
+        "dm2v2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 141,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/dm2v2.json"
+    },
+    {
+      "name": "Увеличенный магазин ОЦ-14",
+      "reason": "barter_attachment",
+      "ids": [
+        "2o7l5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 142,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/2o7l5.json"
+    },
+    {
+      "name": "Увеличенный магазин ПМ/ПБ",
+      "reason": "barter_attachment",
+      "ids": [
+        "n4z22"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 143,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/n4z22.json"
+    },
+    {
+      "name": "Увеличенный магазин Форт-12",
+      "reason": "barter_attachment",
+      "ids": [
+        "p6y14"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 144,
+      "source_category": "Магазины",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/mag/p6y14.json"
+    },
+    {
+      "name": "Боковой кронштейн с планкой Пикатинни",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz9dn"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 145,
+      "source_category": "Цевья и крепления",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/forend/zz9dn.json"
+    },
+    {
+      "name": "Надствольное крепление БМ",
+      "reason": "barter_attachment",
+      "ids": [
+        "96prz"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 146,
+      "source_category": "Цевья и крепления",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/forend/96prz.json"
+    },
+    {
+      "name": "Направляющая RIS для дробовиков",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3mdo"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 147,
+      "source_category": "Цевья и крепления",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/forend/y3mdo.json"
+    },
+    {
+      "name": "Планка с базой Пикатинни",
+      "reason": "barter_attachment",
+      "ids": [
+        "g426p"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 148,
+      "source_category": "Цевья и крепления",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/forend/g426p.json"
+    },
+    {
+      "name": "Повышающая RIS-планка",
+      "reason": "barter_attachment",
+      "ids": [
+        "dm27n"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 149,
+      "source_category": "Цевья и крепления",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/forend/dm27n.json"
+    },
+    {
+      "name": "Брелок «Багровый жетон»",
+      "reason": "barter_attachment",
+      "ids": [
+        "kn74v"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 150,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/kn74v.json"
+    },
+    {
+      "name": "Брелок «Всегда готов»",
+      "reason": "barter_attachment",
+      "ids": [
+        "vj75g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 151,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/vj75g.json"
+    },
+    {
+      "name": "Брелок «Дух»",
+      "reason": "barter_attachment",
+      "ids": [
+        "2oywm"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 152,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/2oywm.json"
+    },
+    {
+      "name": "Брелок «Ключ»",
+      "reason": "barter_attachment",
+      "ids": [
+        "p67o5"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 153,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/p67o5.json"
+    },
+    {
+      "name": "Брелок «Механическая лапка»",
+      "reason": "barter_attachment",
+      "ids": [
+        "n47ow"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 154,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/n47ow.json"
+    },
+    {
+      "name": "Брелок «Мини Scorpion EVO 3»",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rz51"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 155,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/0rz51.json"
+    },
+    {
+      "name": "Брелок «Мини SIG Sauer P320»",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw735"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 156,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/rw735.json"
+    },
+    {
+      "name": "Брелок «Мини АМ-17»",
+      "reason": "barter_attachment",
+      "ids": [
+        "j57y6"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 157,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/j57y6.json"
+    },
+    {
+      "name": "Брелок «Мини КС-23»",
+      "reason": "barter_attachment",
+      "ids": [
+        "qj7dk"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 158,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/qj7dk.json"
+    },
+    {
+      "name": "Брелок «Мини Кувалда»",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly7q1"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 159,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/ly7q1.json"
+    },
+    {
+      "name": "Брелок «Неизвестное Вещество»",
+      "reason": "barter_attachment",
+      "ids": [
+        "g461g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 160,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/g461g.json"
+    },
+    {
+      "name": "Брелок «Экспериментальная Пси-сыворотка»",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzdw9"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 161,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/zzdw9.json"
+    },
+    {
+      "name": "Бронзовый жетон бандита",
+      "reason": "barter_attachment",
+      "ids": [
+        "lydm2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 162,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/lydm2.json"
+    },
+    {
+      "name": "Бронзовый жетон сталкера",
+      "reason": "barter_attachment",
+      "ids": [
+        "1rgzr"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 163,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/1rgzr.json"
+    },
+    {
+      "name": "Золотой жетон бандита",
+      "reason": "barter_attachment",
+      "ids": [
+        "0r1gk"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 164,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/0r1gk.json"
+    },
+    {
+      "name": "Золотой жетон сталкера",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz4rk"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 165,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/zz4rk.json"
+    },
+    {
+      "name": "Серебряный жетон бандита",
+      "reason": "barter_attachment",
+      "ids": [
+        "rwd5z"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 166,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/rwd5z.json"
+    },
+    {
+      "name": "Серебряный жетон сталкера",
+      "reason": "barter_attachment",
+      "ids": [
+        "g4dqn"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 167,
+      "source_category": "Аксессуары / брелоки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/accessory/g4dqn.json"
+    },
+    {
+      "name": "HQ ISSUE Low-Profile Laser Sight (красный лазер)",
+      "reason": "barter_attachment",
+      "ids": [
+        "rw03g"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 168,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/rw03g.json"
+    },
+    {
+      "name": "HQ ISSUE Mini Laser Sight (зеленый лазер)",
+      "reason": "barter_attachment",
+      "ids": [
+        "ly4qj"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 169,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/ly4qj.json"
+    },
+    {
+      "name": "M203",
+      "reason": "barter_attachment",
+      "ids": [
+        "1r1j6"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 170,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/1r1j6.json"
+    },
+    {
+      "name": "ГП-25 «Костер»",
+      "reason": "barter_attachment",
+      "ids": [
+        "96kw0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 171,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/96kw0.json"
+    },
+    {
+      "name": "Защитная планка, олива",
+      "reason": "barter_attachment",
+      "ids": [
+        "96pvq"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 172,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/96pvq.json"
+    },
+    {
+      "name": "Защитная планка, хаки",
+      "reason": "barter_attachment",
+      "ids": [
+        "1r3vr"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 173,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/1r3vr.json"
+    },
+    {
+      "name": "Защитная планка, черная",
+      "reason": "barter_attachment",
+      "ids": [
+        "g42gn"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 174,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/g42gn.json"
+    },
+    {
+      "name": "Компактная защитная планка, олива",
+      "reason": "barter_attachment",
+      "ids": [
+        "zz9pk"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 175,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/zz9pk.json"
+    },
+    {
+      "name": "Компактная защитная планка, хаки",
+      "reason": "barter_attachment",
+      "ids": [
+        "5lpvo"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 176,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/5lpvo.json"
+    },
+    {
+      "name": "Компактная защитная планка,черная",
+      "reason": "barter_attachment",
+      "ids": [
+        "y3mp0"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 177,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/y3mp0.json"
+    },
+    {
+      "name": "Лазерный целеуказатель «Клещ-2ПС»",
+      "reason": "barter_attachment",
+      "ids": [
+        "zzpm2"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 178,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/zzpm2.json"
+    },
+    {
+      "name": "Тактический блок Зенит «Перст-3»",
+      "reason": "barter_attachment",
+      "ids": [
+        "0rv5d"
+      ],
+      "match": "id",
+      "source_sheet": "Бартерные обвесы",
+      "source_row": 179,
+      "source_category": "Прочие обвесы / ЛЦУ / планки",
+      "source": "https://github.com/EXBO-Studio/stalzone-database/blob/main/ru/items/attachment/other/0rv5d.json"
+    }
+  ]
+}

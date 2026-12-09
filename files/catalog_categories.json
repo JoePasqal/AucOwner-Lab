@@ -1,0 +1,7358 @@
+{
+  "source": "STALZONE_аукционные_предметы_по_категориям_03-11-2026.xlsx",
+  "groups": [
+    {
+      "id": "armor",
+      "name": "Броня"
+    },
+    {
+      "id": "weapon",
+      "name": "Оружие"
+    },
+    {
+      "id": "attachment",
+      "name": "Обвесы и модули"
+    },
+    {
+      "id": "cosmetics",
+      "name": "Облики и скины"
+    },
+    {
+      "id": "container",
+      "name": "Контейнеры, рюкзаки и сумки"
+    },
+    {
+      "id": "device",
+      "name": "Детекторы"
+    },
+    {
+      "id": "premium",
+      "name": "Премиум"
+    },
+    {
+      "id": "battlepass",
+      "name": "Боевой пропуск"
+    },
+    {
+      "id": "parts",
+      "name": "Части и чертежи"
+    },
+    {
+      "id": "paint",
+      "name": "Краски"
+    },
+    {
+      "id": "other",
+      "name": "Прочее"
+    }
+  ],
+  "items": [
+    {
+      "id": "y3q1o",
+      "name": "SBA TANK",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "6w0p0",
+      "name": "«Гражданин»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "ly30j",
+      "name": "«Долгожитель»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "2oq75",
+      "name": "«Незнакомец»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "96npy",
+      "name": "«Полярник»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "zzy6y",
+      "name": "Бандитский «Крот»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g4yw6",
+      "name": "Бандитский кожак",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "0r429",
+      "name": "Бандитский костюм",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "knqmy",
+      "name": "Бандитский плащ",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "zzy1n",
+      "name": "Бронекостюм «Алтын»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "1rkz2",
+      "name": "Бронекостюм «Армай»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "4qlwo",
+      "name": "Бронекостюм «Булат-М»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "1rk32",
+      "name": "Бронекостюм «Кварц»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "zzyjk",
+      "name": "Бронекостюм «КЗ-2»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g4y5p",
+      "name": "Бронекостюм «КЗ-3а»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "5lr20",
+      "name": "Бронекостюм «КЗ-3б»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "qj1lk",
+      "name": "Бронекостюм «КЗ-4»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "j5krg",
+      "name": "Бронекостюм «Призрачный охотник»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "knq0p",
+      "name": "Бронекостюм «Рысь»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g4y25",
+      "name": "Бронекостюм «Скиталец»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "ok3q0",
+      "name": "Бронескелет «Альбатрос-Перехватчик»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "wj4no",
+      "name": "Бронескелет «Альбатрос-Штурмовик»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "knqly",
+      "name": "Броня репортера",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "5lr4q",
+      "name": "Защитный бронекостюм «Йорш»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "1rk7g",
+      "name": "ЗК-1 «Отмычка»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "rwgl5",
+      "name": "КИМ-100 «Гранат»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "0rnw1",
+      "name": "КИМ-102 «Циркон»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "rwnzv",
+      "name": "КИМ-105 «Топаз»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "0r4q9",
+      "name": "КИМ-113 «Иолит»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "m06vy",
+      "name": "КИМ-116 «Изумруд»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "ok096",
+      "name": "КИМ-122 «Аметист»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "wjgq3",
+      "name": "КИМ-85Д",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "n4r21",
+      "name": "КИМ-Х «АТЛАС»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "qjo2j",
+      "name": "Комбинезон «Аврора»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "p69k2",
+      "name": "Комбинезон «Ганимед»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "1rkn1",
+      "name": "Комбинезон «Магнит»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "4qldn",
+      "name": "Комбинезон «Тонга»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g4y3n",
+      "name": "Костюм «КЗ-1»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "y35ok",
+      "name": "Костюм «Крот»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "7lmpj",
+      "name": "Костюм «Хулиган»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "3g6p5",
+      "name": "Костюм «Штрих»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "0r4gy",
+      "name": "Костюм «Экспедиция»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "2oqnl",
+      "name": "Костюм АО-1 «Бродяга»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "96n2l",
+      "name": "Куртка",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "dmgjj",
+      "name": "Лечебный «Комбат»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "dmgw2",
+      "name": "Маскировочный костюм",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "96nrq",
+      "name": "Модная куртка",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "y35q0",
+      "name": "Пальто со шляпой",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "4ql0r",
+      "name": "Плащ",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "96ngz",
+      "name": "Продвинутый ОЗК",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "5lr71",
+      "name": "Сталкерская кожанка",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "vj1kp",
+      "name": "Таинственный незнакомец",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "p6my4",
+      "name": "Теплый свитер",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "wjg2o",
+      "name": "Тяжелый бронекостюм «Алтын-Т»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "qjomk",
+      "name": "Тяжелый бронекостюм «Идущий в метели»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "y359o",
+      "name": "Тяжелый бронекостюм «Туманный охотник»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "y35l3",
+      "name": "УКАЗ «Спаннер»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g43rp",
+      "name": "Экзоброня JD ZIVCAS 2A",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "m03w7",
+      "name": "Экзоброня ZIVCAS M2-C",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "zzjgn",
+      "name": "Экзоброня «Альбатрос-Лазутчик»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "knqkv",
+      "name": "Экзоброня «Альбатрос-Разведчик»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "ly3w1",
+      "name": "Экзоброня «Антарес»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "5l1q0",
+      "name": "Экзоброня «Гектор»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "g4yq5",
+      "name": "Экзоброня «Гренадер»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "p6mg4",
+      "name": "Экзоброня «Крысолов»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "n4363",
+      "name": "Экзоброня «Куница»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "qjoz3",
+      "name": "Экзоброня «Медведь»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "kn3yv",
+      "name": "Экзоброня «Ригель»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "zzy9m",
+      "name": "Экзоскелет «Абориген»",
+      "group": "armor",
+      "sheet": "Броня",
+      "subtype": "Броня"
+    },
+    {
+      "id": "0r2g1",
+      "name": "9А-91",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qj2zk",
+      "name": "AA-12",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m02jr",
+      "name": "AAC Honey Badger",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj792",
+      "name": "Alpine TPG-1",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5lm4",
+      "name": "Beretta ARX-160",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5ly4",
+      "name": "Bren",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7lno6",
+      "name": "CheyTac M200 Intervention",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2ongl",
+      "name": "Cheytac M300",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qj253",
+      "name": "Chiappa Triple Crown",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmjog",
+      "name": "Cobra Two-Tone",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz29n",
+      "name": "Cobray Terminator",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4qn7r",
+      "name": "CR-380",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "3gnl1",
+      "name": "CR-72",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "0r211",
+      "name": "Crye Precision SIX12",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4qnnj",
+      "name": "CZ 75 FA",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p63w4",
+      "name": "Derya MK-12 AS-103S",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj2zd",
+      "name": "DSA-58",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5od6",
+      "name": "FAMAS G2",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "ly2d1",
+      "name": "FAMAS G2 SG",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5oq0",
+      "name": "FG-42 «Хлыст»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5lnw0",
+      "name": "FN FAL",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7lng9",
+      "name": "FN Five-seveN",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qj26k",
+      "name": "FN SCAR SSR",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj75o",
+      "name": "FN SCAR-H",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y32lo",
+      "name": "FN SCAR-L",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y3j20",
+      "name": "Gerber Downrange Tomahawk",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5or6",
+      "name": "Glock 18C",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj297",
+      "name": "Glock 18X",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6w64y",
+      "name": "Grizzly 8.5",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5lnv0",
+      "name": "HK MP5K",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "lylnq",
+      "name": "HK MP7A2",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "okm20",
+      "name": "HK PSG1",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969vz",
+      "name": "HK UMP9",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y32wo",
+      "name": "HK XM8",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "n4md3",
+      "name": "HK XM8S",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmjwn",
+      "name": "HK416",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p63d2",
+      "name": "HK417",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4mgp",
+      "name": "IMI Micro Uzi",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1r7v1",
+      "name": "IMI Mini Uzi",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y32po",
+      "name": "Ingram MAC-10",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2ony6",
+      "name": "IWI Tavor X95",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "knvmj",
+      "name": "Jagdkommando",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5op4",
+      "name": "K15",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1r731",
+      "name": "Kbk wz. 88 Tantal",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj2mp",
+      "name": "KS-12 Komrad",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5ln40",
+      "name": "LR-300",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0mz2",
+      "name": "M1014 Breacher",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw255",
+      "name": "M249 SAW",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "lyljj",
+      "name": "M4 LB",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj427",
+      "name": "M48 Tomahawk",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qj2l9",
+      "name": "M60E4",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6w61n",
+      "name": "Magpul FMG-9",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "knm6y",
+      "name": "Mauser 98k",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw2d5",
+      "name": "McMillan CS5",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5lnq4",
+      "name": "MG 3",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "lylqq",
+      "name": "MG-34",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4q0gl",
+      "name": "MK47 Mutant",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "n4m93",
+      "name": "MP-412",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmjz2",
+      "name": "Pancor Jackhammer",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6w6lp",
+      "name": "PzB 38",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "3gnzl",
+      "name": "QBU-191",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96m4w",
+      "name": "QBZ-191 «Буревестник»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7lnj7",
+      "name": "SA-58 CTC",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz24n",
+      "name": "SIG SG 550 Sniper",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "okmym",
+      "name": "SIX12 первопроходцев Севера",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "okm10",
+      "name": "Steyr AUG 9mm",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p63g2",
+      "name": "Steyr AUG A1",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969jz",
+      "name": "Steyr AUG A2",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1r7g1",
+      "name": "Steyr AUG A3",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz7q2",
+      "name": "Steyr AUG A3 9mm XS",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4qnkr",
+      "name": "Steyr Scout",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "0r3or",
+      "name": "StG-44",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2onjv",
+      "name": "Tec-DC9",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y32nk",
+      "name": "WA2000",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rwz0z",
+      "name": "ZIVCAS Valor",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "lyv42",
+      "name": "ZIVCAS Zeus-77",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969kl",
+      "name": "«Воздухан»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw23l",
+      "name": "«Волна»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1rjvr",
+      "name": "«Гладиус»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "dmvvg",
+      "name": "«Друг болотника»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p614d",
+      "name": "«Катран-1»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj447",
+      "name": "«Криомансер»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "n42q9",
+      "name": "«Лепесток»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "1r756",
+      "name": "«Лягуха»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4vk6",
+      "name": "«Мечта»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj6m3",
+      "name": "«Огниво»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "0rqkk",
+      "name": "«Пламенный привет»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rwzmv",
+      "name": "«Пчела»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw27g",
+      "name": "«Рапира»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96w5q",
+      "name": "«Рвач»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "0r2zd",
+      "name": "«Уравнитель»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6wz1n",
+      "name": "«Флюорит»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "knv1p",
+      "name": "«Хладомет»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4q12o",
+      "name": "«Хладорез»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969r0",
+      "name": "«Цунами»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7l5g9",
+      "name": "«Эндшпиль»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj72d",
+      "name": "АВТ-40",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz2rn",
+      "name": "АК-105",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4mdp",
+      "name": "АК-12",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmjdn",
+      "name": "АК-308",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96my0",
+      "name": "АЛК-22 «Стрекоза»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "3g9n1",
+      "name": "Алюминиевая бита",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4mqp",
+      "name": "АПС",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4v2p",
+      "name": "Атам",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2olnv",
+      "name": "Бита с гвоздями",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qjgr4",
+      "name": "Боевой топор Русов",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zzllk",
+      "name": "Бритва",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "knmdv",
+      "name": "Винтовка Гаусса",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0mo7",
+      "name": "ВСК-94",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "gdj6",
+      "name": "Детектор узкого диапазона «Эльбрус»",
+      "group": "device",
+      "sheet": "Детекторы",
+      "subtype": "Детектор (раздел оружия EXBO)"
+    },
+    {
+      "id": "ok995",
+      "name": "Диверсионный нож",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1rdnq",
+      "name": "ДП",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6wzzn",
+      "name": "Едкая пила",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "vj497",
+      "name": "Казачья шашка",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "n42y9",
+      "name": "Керамбит Steel Tiger",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "n4229",
+      "name": "Керамбит из когтя",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "y3jj0",
+      "name": "Кислотная бритва",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2ollv",
+      "name": "Классический M9",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0v5k",
+      "name": "Костяной нож",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96wwq",
+      "name": "Кусок трубы",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "0rq2k",
+      "name": "Ледоруб",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "knvvj",
+      "name": "Ледяной кукри",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qjgg4",
+      "name": "Ледяной ледоруб",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "n42m9",
+      "name": "Мачете «ЭМЧес»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "ok9w5",
+      "name": "Мизерикорд",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "ok9j5",
+      "name": "Морозная бритва",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7lnk7",
+      "name": "МЦ-116М",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw2ky",
+      "name": "МЦ-255",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1rjqr",
+      "name": "Мясницкий крюк",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "3g991",
+      "name": "Мясницкий нож",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4q11j",
+      "name": "Нож из шипа",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "7l559",
+      "name": "Нож с обратным хватом",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "m0vvk",
+      "name": "НР-43",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zzlvm",
+      "name": "Огнемет",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5lggo",
+      "name": "Огненная бритва",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw26v",
+      "name": "ОТЛ-03 «Карбач»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz7q9",
+      "name": "ОЦ-14М «Разряд»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4qnwn",
+      "name": "ОЦ-14М «Ураган»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5o9g",
+      "name": "ОЦ-62",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969mq",
+      "name": "ПБ",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1rj9g",
+      "name": "ПМ вечного новичка",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz2pn",
+      "name": "ПММ",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "6wrqj",
+      "name": "Потертый K2",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0m7j",
+      "name": "ПП «Орех»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p6rm6",
+      "name": "ППШ",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj66z",
+      "name": "Прижигатель",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "4qnyn",
+      "name": "ПТРД-М",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zz22k",
+      "name": "Р-92",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "g4vj5",
+      "name": "РГ-6",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96w1y",
+      "name": "РГМ-40 «Кастет»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rwzqz",
+      "name": "Ритуальный топор",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj7v3",
+      "name": "РМО-93",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zzl6m",
+      "name": "РПГ-7",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj7qo",
+      "name": "РПК",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "2onz6",
+      "name": "РПК-16",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj7nd",
+      "name": "РПЛ-20",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rwz2z",
+      "name": "Русский штык",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "qjg24",
+      "name": "Саперная лопата",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "g4vvn",
+      "name": "Саперная лопата",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "knm0v",
+      "name": "СВ-98",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmj6j",
+      "name": "СВЧ",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5lgvo",
+      "name": "Синобигатана",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "5wd1",
+      "name": "СН-2 «Нога»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Поисковое устройство"
+    },
+    {
+      "id": "yw7k",
+      "name": "СН-2у «Ножка»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Поисковое устройство"
+    },
+    {
+      "id": "5lnp0",
+      "name": "СОК-94",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "wj71z",
+      "name": "СР-1 «Гюрза»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "rw2zz",
+      "name": "СР-1-10",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7lrm3",
+      "name": "Старый FN FAL",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "1rjjr",
+      "name": "Старый серп",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "j5vol",
+      "name": "Танто с кольцом",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "lyvv2",
+      "name": "Твичер",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmvjg",
+      "name": "Телескопическая дубинка",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7l5n9",
+      "name": "Тесак",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "j5vvl",
+      "name": "Тесак военсталов",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "3gn5g",
+      "name": "ТКБ-0146М",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0vmk",
+      "name": "Топор",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Холодное оружие / инструмент"
+    },
+    {
+      "id": "0rqqk",
+      "name": "УВСР",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "p611d",
+      "name": "Шипастая дубинка",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dm2y9",
+      "name": "2A Armament X3 Compensator",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "0rp7r",
+      "name": "Fortis RED Brake",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "rw4vl",
+      "name": "Hybrid 46",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "7lpwr",
+      "name": "Titan-9 Long",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "n4zkw",
+      "name": "Vendetta Precision VP-09 Interceptor",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "m0gqr",
+      "name": "«Антитеза»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "3g7k5",
+      "name": "«Дистония»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "4qp1o",
+      "name": "Барабанный магазин 5.45",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "6wpz0",
+      "name": "Барабанный магазин 5.45 в чехле",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "rw4ry",
+      "name": "Барабанный магазин 5.56 NATO EMAG",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "4qp0o",
+      "name": "Барабанный магазин 5.56 NATO черный",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "wjro3",
+      "name": "Барабанный магазин 5.56 NATO, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "vjl9p",
+      "name": "Барабанный магазин 6П62",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "1r3j2",
+      "name": "Барабанный магазин 7.62x39",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "qjwv3",
+      "name": "Барабанный магазин AA-12",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "7lprj",
+      "name": "Барабанный магазин Scorpion",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "kn9vp",
+      "name": "Барабанный магазин для ПМ",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "y3mz3",
+      "name": "Барабанный магазин ППШ",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "y3mgw",
+      "name": "Глушитель FA556 Mini",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Глушитель"
+    },
+    {
+      "id": "p6yq5",
+      "name": "Глушитель Knight Nord",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Глушитель"
+    },
+    {
+      "id": "wjr9d",
+      "name": "Глушитель Salvo 12",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Глушитель"
+    },
+    {
+      "id": "ok5p4",
+      "name": "Глушитель «Торопыжка»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Глушитель"
+    },
+    {
+      "id": "j52q4",
+      "name": "Глушитель МЦ-558",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Глушитель"
+    },
+    {
+      "id": "5l6gg",
+      "name": "Гранатомет FN EGLM",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Подствольный гранатомёт"
+    },
+    {
+      "id": "g49v0",
+      "name": "Гранатомет для ОЦ-14 «Гроза»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Подствольный гранатомёт"
+    },
+    {
+      "id": "ok544",
+      "name": "ДТК QD556 Sport Adjustable Saimaa Still",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Надульное устройство"
+    },
+    {
+      "id": "vjl3g",
+      "name": "ДТК Stable Nord",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Надульное устройство"
+    },
+    {
+      "id": "6wpy6",
+      "name": "ДТК «Окоем»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Надульное устройство"
+    },
+    {
+      "id": "dm259",
+      "name": "ДТК Кочевник 9",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Надульное устройство"
+    },
+    {
+      "id": "96pnz",
+      "name": "Крепление на рукоятке переноски",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "1r3k1",
+      "name": "Крепление на рукоятке переноски",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "vjl7d",
+      "name": "Крепление прицела для M16A2",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "m0g77",
+      "name": "Кронштейн Кочетова «Патриот» с планкой Пикатинни",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "qjw7k",
+      "name": "Кронштейн СКС - ласточкин хвост",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "1r351",
+      "name": "Кронштейн-планка RIS",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "j56z0",
+      "name": "Ложе M1A с планками Пикатинни",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "0rv99",
+      "name": "Ложе Springfield M1A PACS",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "dm2l5",
+      "name": "ЛЦУ Compact Nord",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "2o760",
+      "name": "ЛЦУ Truglo-Ace",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "g42w5",
+      "name": "Магазин 5.56 NATO PMAG, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "j52lg",
+      "name": "Магазин 7.62 NATO PMAG, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "ly1lo",
+      "name": "Магазин 7.62 NATO PMAG, черный",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "rw4zy",
+      "name": "Магазин ПП-2000",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "j52vg",
+      "name": "Магазин ПП-91",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "3g72l",
+      "name": "Набор планок для ППШ",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "1r3oq",
+      "name": "Отечественный самодельный компенсатор",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "96p3w",
+      "name": "Пламегаситель «Крен»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Надульное устройство"
+    },
+    {
+      "id": "ok570",
+      "name": "Планка RIS на ПП-91 «Кедр»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "3gp6g",
+      "name": "Планка Пикатинни для Mauser 98k",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "2o7q6",
+      "name": "Планка Пикатинни для СВТ",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "zzpdn",
+      "name": "Прицел «Композит 2.8»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "knwdv",
+      "name": "Прицел коллиматорный Barska",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "j56d6",
+      "name": "Прицел коллиматорный Barska",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "3g7wg",
+      "name": "Прицел коллиматорный DM",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "4qv4n",
+      "name": "Прицел коллиматорный Five-seveN",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "96vrz",
+      "name": "Прицел коллиматорный Sig Sauer SX",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "g4g6p",
+      "name": "Прицел коллиматорный Walther",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "rw0d5",
+      "name": "Прицел коллиматорный «Bering OPTICS»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "wjpdo",
+      "name": "Прицел коллиматорный «Баркас»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "7l6j7",
+      "name": "Прицел коллиматорный «Кобра»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "5lvk0",
+      "name": "Прицел коллиматорный «Перспектива»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "y3pdo",
+      "name": "Прицел коллиматорный «Трапеция»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "y3pwo",
+      "name": "Прицел коллиматорный ОКП-7",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "6wvqy",
+      "name": "Прицел коллиматорный Панорама",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "vjpzd",
+      "name": "Прицел коллиматорный ПК-01(Т)",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "dm0dn",
+      "name": "Прицел коллиматорный ПК-01(Т/З)",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "2o2y6",
+      "name": "Прицел коллиматорный РУСАК",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "ly4z2",
+      "name": "Прицел оптический Acecare",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "rw0qz",
+      "name": "Прицел оптический NcStar VISM",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "5lv9o",
+      "name": "Прицел оптический Sig Sauer",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "n4qy9",
+      "name": "Прицел оптический Steiner",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "p6l4d",
+      "name": "Прицел оптический Steiner",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прицел"
+    },
+    {
+      "id": "dm0z2",
+      "name": "РК-2",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "zzp6m",
+      "name": "Рукоятка Defense Nord",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "g4gw5",
+      "name": "Рукоятка Fortis Nord",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "g4qng",
+      "name": "Рукоять Fab defence AG-47, зеленый",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "zzr39",
+      "name": "Рукоять Fab defence AG-47, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "1rz9q",
+      "name": "Рукоять Fab defence AG-47, черный",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "zzrw9",
+      "name": "Рукоять Fab defence AGR-43, зеленый",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "5l4o4",
+      "name": "Рукоять Fab defence AGR-43, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "g4q1g",
+      "name": "Рукоять Fab defence AGR-43, черный",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "96ldw",
+      "name": "Рукоять РК-3",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "96pdw",
+      "name": "Самодельный компенсатор NATO",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "qjrd6",
+      "name": "Самодельный ЛЦУ",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "6wp10",
+      "name": "Самодельный магазин 7.62x39",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "rw09v",
+      "name": "Тактическая накладка СКС",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Прочий обвес"
+    },
+    {
+      "id": "knw1p",
+      "name": "Тактическая рукоятка Fortis SHIFT Vertical, оранжевая",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "5lv7q",
+      "name": "Тактическая рукоятка REG Fab Defence, серый",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "zzpvm",
+      "name": "Тактическая рукоятка REG Fab Defence, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "96v2y",
+      "name": "Тактическая рукоятка «Блиц»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "7l62j",
+      "name": "Тактическая рукоятка «Перо»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "6wv20",
+      "name": "Тактическая рукоятка «Утяжелитель»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "5lvmg",
+      "name": "Тактический блок AN/PEQ 15, хаки",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "y3prz",
+      "name": "Тактический блок AN/PEQ 15, черный",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "j56y7",
+      "name": "Тактический блок AN/PEQ 15, черный (зеленый лазер)",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "ЛЦУ"
+    },
+    {
+      "id": "vjp5r",
+      "name": "Тактическое ложе для СКС",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "kn9mp",
+      "name": "Увеличенный магазин 5.45",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "7lp5j",
+      "name": "Увеличенный магазин PSG1",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "3gpr5",
+      "name": "Увеличенный магазин SIG Sauer P320",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "96pwy",
+      "name": "Увеличенный магазин АК-308",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "5lvdq",
+      "name": "Угловая рукоятка РК-1",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Рукоятка"
+    },
+    {
+      "id": "vjl4p",
+      "name": "Удлинитель магазина MP-133/MP-153",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "qjr3j",
+      "name": "Цевье M1A с планкой Пикатинни",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "zzpwy",
+      "name": "Цевье MP5 с планками Пикатинни",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "5lvo1",
+      "name": "Цевье RIS P90",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "0rv69",
+      "name": "Цевье Б-21М",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "4qv7r",
+      "name": "Цевье с направляющей RIS для Uzi",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Крепление/цевьё"
+    },
+    {
+      "id": "n4zy2",
+      "name": "Эргономичный магазин 12.7",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "ok5wm",
+      "name": "Эргономичный магазин 5.45",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "g4205",
+      "name": "Эргономичный магазин 5.56",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "0rpky",
+      "name": "Эргономичный магазин 7.62",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "1r3d2",
+      "name": "Эргономичный магазин 7.62 NATO",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "m0g52",
+      "name": "Эргономичный магазин 7.62x39",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "p6y44",
+      "name": "Эргономичный магазин 9x39",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Магазин"
+    },
+    {
+      "id": "512o",
+      "name": "ZIVCAS ArcticSafe-6",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "0nok",
+      "name": "Контейнер «Вязанка»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "j34l",
+      "name": "Контейнер «Дубак»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "p99d",
+      "name": "Контейнер «ИУ-2»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "9yyq",
+      "name": "Контейнер «КЗС-1»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "2v9v",
+      "name": "Контейнер «Колотун»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "l362",
+      "name": "Контейнер «КРАБ-6»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "w42z",
+      "name": "Контейнер «Овертон»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "g3ln",
+      "name": "Контейнер «Холодильник»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "3d11",
+      "name": "Контейнер «Холодок»",
+      "group": "container",
+      "sheet": "Контейнеры",
+      "subtype": "Контейнеры"
+    },
+    {
+      "id": "vyjd",
+      "name": "ZIVCAS Sisyphus-6",
+      "group": "container",
+      "sheet": "Рюкзаки и сумки",
+      "subtype": "Рюкзаки и сумки"
+    },
+    {
+      "id": "51zo",
+      "name": "«Вьюк»",
+      "group": "container",
+      "sheet": "Рюкзаки и сумки",
+      "subtype": "Рюкзаки и сумки"
+    },
+    {
+      "id": "zjqk",
+      "name": "Марафонская сумка",
+      "group": "container",
+      "sheet": "Рюкзаки и сумки",
+      "subtype": "Рюкзаки и сумки"
+    },
+    {
+      "id": "yq90",
+      "name": "Рюкзак «Хитин»",
+      "group": "container",
+      "sheet": "Рюкзаки и сумки",
+      "subtype": "Рюкзаки и сумки"
+    },
+    {
+      "id": "v667",
+      "name": "Сумка «Тюк»",
+      "group": "container",
+      "sheet": "Рюкзаки и сумки",
+      "subtype": "Рюкзаки и сумки"
+    },
+    {
+      "id": "m0jyj",
+      "name": "Премиум на 1 день",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "1 дней"
+    },
+    {
+      "id": "dm195",
+      "name": "Премиум на 14 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "14 дней"
+    },
+    {
+      "id": "7l9d3",
+      "name": "Премиум на 180 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "180 дней"
+    },
+    {
+      "id": "okrno",
+      "name": "Премиум на 2 дня",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "2 дней"
+    },
+    {
+      "id": "n4lo6",
+      "name": "Премиум на 3 дня",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "3 дней"
+    },
+    {
+      "id": "2opw0",
+      "name": "Премиум на 30 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "30 дней"
+    },
+    {
+      "id": "p60o6",
+      "name": "Премиум на 5 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "5 дней"
+    },
+    {
+      "id": "vjd5n",
+      "name": "Премиум на 7 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "7 дней"
+    },
+    {
+      "id": "3gv2z",
+      "name": "Премиум на 90 дней",
+      "group": "premium",
+      "sheet": "Премиум",
+      "subtype": "90 дней"
+    },
+    {
+      "id": "q0pq3",
+      "name": "Часть AA-12 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "j0wqg",
+      "name": "Часть AA-12 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "gnz45",
+      "name": "Часть ACOG 2x40 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "z3nzm",
+      "name": "Часть ACOG 2x40 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "55j5q",
+      "name": "Часть ACOG 2x40 #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "dr96g",
+      "name": "Часть Bren",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "y4643",
+      "name": "Часть DOTSAT #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "w3y33",
+      "name": "Часть DOTSAT #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "4kjko",
+      "name": "Часть DOTSAT #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "4kjoo",
+      "name": "Часть FN SCAR SSR #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "kr26p",
+      "name": "Часть FN SCAR SSR #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "ol64m",
+      "name": "Часть HK XM8S #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "nkoj2",
+      "name": "Часть HK XM8S #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "342o5",
+      "name": "Часть JD ZIVCAS 2A #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "77dwj",
+      "name": "Часть JD ZIVCAS 2A #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "6ojw0",
+      "name": "Часть Lantac BMD #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "9do6y",
+      "name": "Часть Lantac BMD #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "19yr2",
+      "name": "Часть Lantac BMD #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "kr2rp",
+      "name": "Часть Lantac Dragon #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "q0p03",
+      "name": "Часть Lantac Dragon #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "j0w0g",
+      "name": "Часть Lantac Dragon #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "55jlq",
+      "name": "Часть McMillan CS5 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "y4633",
+      "name": "Часть McMillan CS5 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "vn507",
+      "name": "Часть MG-34",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "9doqy",
+      "name": "Часть MG3 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "19y02",
+      "name": "Часть MG3 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "l0o92",
+      "name": "Часть MK47 Mutant #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "rj96z",
+      "name": "Часть MK47 Mutant #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "21wgv",
+      "name": "Часть PzB 38",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "pjoq4",
+      "name": "Часть QBZ-191 «Буревестник» #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "vn53p",
+      "name": "Часть QBZ-191 «Буревестник» #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "l0o0o",
+      "name": "Часть SA-58 CTC #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "rj9jy",
+      "name": "Часть SA-58 CTC #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "l0oko",
+      "name": "Часть SBA Tank #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "rj9my",
+      "name": "Часть SBA Tank #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "rj9wy",
+      "name": "Часть Scorpion EVO III #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "006ry",
+      "name": "Часть Scorpion EVO III #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "mrn02",
+      "name": "Часть Scorpion EVO III #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "ol6km",
+      "name": "Часть Scorpion EVO III #4",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "nko42",
+      "name": "Часть SIG Sauer P320 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "pjo64",
+      "name": "Часть SIG Sauer P320 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "vn5jp",
+      "name": "Часть SIG Sauer P320 #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "dr9m2",
+      "name": "Часть SIG Sauer P320 #4",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "pjo5d",
+      "name": "Часть STG-44",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "21wo5",
+      "name": "Часть VIKING Tactics #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "342g5",
+      "name": "Часть VIKING Tactics #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "77dlj",
+      "name": "Часть VIKING Tactics #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "kr2np",
+      "name": "Часть АМ-17 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "q0pj3",
+      "name": "Часть АМ-17 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "j0w5g",
+      "name": "Часть АМ-17 #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "l0oyo",
+      "name": "Часть АМ-17 #4",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "19yo2",
+      "name": "Часть комбинезона «Ригель» #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "gnzk5",
+      "name": "Часть комбинезона «Ригель» #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "z3nwm",
+      "name": "Часть КС-23 #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "9dokq",
+      "name": "Часть КС-23 #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "19y1r",
+      "name": "Часть КС-23 #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "gnz9n",
+      "name": "Часть КС-23 #4",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "dr9r2",
+      "name": "Часть Кувалды #1",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "21w15",
+      "name": "Часть Кувалды #2",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "34245",
+      "name": "Часть Кувалды #3",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "77d7j",
+      "name": "Часть Кувалды #4",
+      "group": "parts",
+      "sheet": "ЧастиЧертежи",
+      "subtype": "Часть оружия/снаряжения"
+    },
+    {
+      "id": "zz01y",
+      "name": "/seppuku",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "m016r",
+      "name": "CCA-Zephyr",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "dmpjn",
+      "name": "GLK-1",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "96k7l",
+      "name": "JDK-3",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "vjg2d",
+      "name": "MPL-2",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "1r6wq",
+      "name": "ZIVCAS Prototype 71790",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "1r1gq",
+      "name": "ZIVCAS «Citadel»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "4q5dr",
+      "name": "ZIVCAS «Gurkhas»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "zz049",
+      "name": "ZIVCAS «Heritage»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "6w7ry",
+      "name": "ZIVCAS «Hornet»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "961mz",
+      "name": "ZIVCAS «Judge»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "kn54y",
+      "name": "ZIVCAS «Razor»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "g49dg",
+      "name": "ZIVCAS «Spectre»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "3g3rg",
+      "name": "ZIVCAS «Sting»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "1r4d1",
+      "name": "ZIVCAS «Supremacy»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "2o3d6",
+      "name": "ZIVCAS «Vortex»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "7l3r7",
+      "name": "ZIVCAS «Wasp»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "oknv0",
+      "name": "«Castor F2N»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "vjr47",
+      "name": "«Der schwarze Tod»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "dmqjg",
+      "name": "«Elbrick»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "p6w25",
+      "name": "«HABOLOG»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "zz6q9",
+      "name": "«Hell Rider»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "4q2dl",
+      "name": "«III-B»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "y3yoo",
+      "name": "«JFG»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "y3oqw",
+      "name": "«Mark V»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "vjmyg",
+      "name": "«Spectre»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "j5934",
+      "name": "«USS-01»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "kn133",
+      "name": "«АBS380»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "g4pvp",
+      "name": "«Авра»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "2o49m",
+      "name": "«Агент»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "wjo6z",
+      "name": "«Адмирал»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "5ldl1",
+      "name": "«Алый саван»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "qj499",
+      "name": "«Анархист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "n4np3",
+      "name": "«Антициклон»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "dm6g9",
+      "name": "«Арбитр»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "rwy5g",
+      "name": "«Арбуз»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив контейнера"
+    },
+    {
+      "id": "dmz19",
+      "name": "«Арктика»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "7l2yr",
+      "name": "«Архангел»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "5l3g0",
+      "name": "«Багряный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "2ogym",
+      "name": "«Белый шум»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "zz75k",
+      "name": "«Бес»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "n4pm9",
+      "name": "«Блаженная жатва»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "5ld90",
+      "name": "«Ближний круг»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "0r91r",
+      "name": "«Боевой зверь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "rwrzz",
+      "name": "«Бронебойный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "5ldgo",
+      "name": "«Буксир»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "962yw",
+      "name": "«БУЛЬДОЗЕР»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "zz7zy",
+      "name": "«Бусидо»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "wj022",
+      "name": "«ВЕДАЕТ»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "96m5q",
+      "name": "«Вепрь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "1rdqr",
+      "name": "«Вечная война»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "0r32k",
+      "name": "«Взгляд хищника»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "okzo6",
+      "name": "«Взмах»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "m0zpr",
+      "name": "«Взрыв красок»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "7l3n7",
+      "name": "«Винт»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "g40on",
+      "name": "«Винтаж»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "9619z",
+      "name": "«Возглас Изнанки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "n4p29",
+      "name": "«Возгорание»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "2ogkl",
+      "name": "«Волнорез»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "ly5l1",
+      "name": "«Вопль»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "qyvk",
+      "name": "«Вспышка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "okz24",
+      "name": "«Выживший»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "m02mk",
+      "name": "«Гад»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "g4046",
+      "name": "«Галахад»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "5l7m4",
+      "name": "«Гвоздодер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "y3yjo",
+      "name": "«Гибельный звон»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "p6nw2",
+      "name": "«Гнев Перуна»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "7l29r",
+      "name": "«Головорез»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "j5go6",
+      "name": "«Гордыня»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "9627w",
+      "name": "«Горнило»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "wjzmo",
+      "name": "«Горохострел»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "7lrr9",
+      "name": "«Грех»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "knlmj",
+      "name": "«Грех»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "dmzk9",
+      "name": "«Грешник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "dmpzn",
+      "name": "«Громовержец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "vjrr7",
+      "name": "«Дагон»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "okv95",
+      "name": "«Две полоски»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "p6nr2",
+      "name": "«Дедал»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "zzo2n",
+      "name": "«Деконструктор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "qjnvk",
+      "name": "«Деловой подход»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "y309k",
+      "name": "«Джомолунгма»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "3gzwk",
+      "name": "«Диапазон»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "3g39g",
+      "name": "«Директива 10»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "4q0nj",
+      "name": "«Догхантер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "rw6dl",
+      "name": "«Дрессировщик Арены»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "wjmkd",
+      "name": "«Дунай»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "y3y2o",
+      "name": "«Душегуб»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "6wrzn",
+      "name": "«Жало»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "5l370",
+      "name": "«Железная рука»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "wjm4d",
+      "name": "«Железяка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "lylyk",
+      "name": "«Жестянка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "rwp25",
+      "name": "«Живодер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "1rd7r",
+      "name": "«Житница»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "zzo6n",
+      "name": "«Жребий гладиатора»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "p6rrd",
+      "name": "«Забойщик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "p6575",
+      "name": "«Забытый гренадер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "m0zlr",
+      "name": "«Закаленный в боях»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "qjv24",
+      "name": "«Запах напалма»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "vj07g",
+      "name": "«Затерянный путник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "2ogzm",
+      "name": "«Зимний солдат»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "p65pw",
+      "name": "«Зубец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "7lov6",
+      "name": "«Иван-1»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "4q5wl",
+      "name": "«Идущий» группы «Норд-22»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "0r3wr",
+      "name": "«Изверг»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "4q2gl",
+      "name": "«Изгой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "p6r3d",
+      "name": "«Излишки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "4q3nn",
+      "name": "«Инфразвук»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "wjo7z",
+      "name": "«Искусство Арсенала»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "0ryor",
+      "name": "«Истязающий»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "1rdrg",
+      "name": "«К звездам!»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "m09oj",
+      "name": "«Казанова»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив контейнера"
+    },
+    {
+      "id": "0rydr",
+      "name": "«Капеллан»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "3gr0k",
+      "name": "«Капитанский»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "y37j0",
+      "name": "«Касатка-1»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "96m6l",
+      "name": "«Квакист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "g4956",
+      "name": "«Клюв Ворона»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "vjgmd",
+      "name": "«Коварство Чемпиона»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "kn143",
+      "name": "«Колебание»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "0r3r9",
+      "name": "«Консервная банка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "qj379",
+      "name": "«Контуженный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "kn573",
+      "name": "«Кореш»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "wj0dd",
+      "name": "«Косатка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1r1wg",
+      "name": "«Костровой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "4q30n",
+      "name": "«Крепкий орешек»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "knzmv",
+      "name": "«Крик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "wj05d",
+      "name": "«Крысиный король»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "9624w",
+      "name": "«Кэрри»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "6w256",
+      "name": "«Ланцелот»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "zzo3m",
+      "name": "«Ларец Пандоры»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик контейнера"
+    },
+    {
+      "id": "3grr1",
+      "name": "«Легат»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "lyg3q",
+      "name": "«Легенда»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "vj0zg",
+      "name": "«Ледокол»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "96mqw",
+      "name": "«Ледяной великан»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "rwkol",
+      "name": "«Леший»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "n4g7w",
+      "name": "«Ликвидатор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "g4wlg",
+      "name": "«Ликвидатор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "lyg6q",
+      "name": "«Лич»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "ly9mq",
+      "name": "«Любимчик толпы»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "okyo4",
+      "name": "«Любимчик Тренера»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "7lr59",
+      "name": "«Люди Зоны»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "wjmwd",
+      "name": "«Магистр рун»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "rwk1l",
+      "name": "«Магмовый воин»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "n450w",
+      "name": "«Марафонец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "m022k",
+      "name": "«Мастак»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "dmql9",
+      "name": "«Матрос»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "2o3l6",
+      "name": "«Медоед»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "0r3qk",
+      "name": "«Мемориал»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "y3okw",
+      "name": "«Меркурий»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "1r62q",
+      "name": "«Мертвый анархист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "zz6j9",
+      "name": "«Мехатроника»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "4q29l",
+      "name": "«МИР»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "6wr6n",
+      "name": "«Мирняк»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "3gz6k",
+      "name": "«Миро»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "j5z74",
+      "name": "«Миротворец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "j59m4",
+      "name": "«Модификация 47»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "0r33k",
+      "name": "«Молодчик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "1rd0q",
+      "name": "«Морж»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "9612z",
+      "name": "«Морозная кость»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "knllj",
+      "name": "«Морозная сталь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "knz1v",
+      "name": "«Морозный перевал»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "962gw",
+      "name": "«Морозоборец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "okny0",
+      "name": "«Мощнейший ствол ящеров»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "6wl46",
+      "name": "«Мудрейший»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "n4n53",
+      "name": "«Мудрость Перуна»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "3gkjk",
+      "name": "«Мученик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "rwrwv",
+      "name": "«Наводчик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "7lrl6",
+      "name": "«Наследник Оазиса»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "wjz6o",
+      "name": "«Начертанный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "1r461",
+      "name": "«Непоколебимый»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "6wrm6",
+      "name": "«Непотопляемый»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "g40rg",
+      "name": "«Нерпа»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "okvm5",
+      "name": "«Ночная охота»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "2oddv",
+      "name": "«Образец S110»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "5l6w4",
+      "name": "«Обскур»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1r15q",
+      "name": "«Одеяние Охотника»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "3gk1k",
+      "name": "«Один»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "p65m5",
+      "name": "«Одинокий охотник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "5l7z4",
+      "name": "«Одноглазый Джо»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "lylv2",
+      "name": "«Окалина»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "7l357",
+      "name": "«Око Бури»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "2o4km",
+      "name": "«Опаленный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "3gzjl",
+      "name": "«Оплавленный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "zz6m9",
+      "name": "«Опричник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "0r959",
+      "name": "«Опустошитель»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "zz0d9",
+      "name": "«Освоение»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "6w76y",
+      "name": "«Отголосок Изнанки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "dm679",
+      "name": "«Отпечаток Изнанки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "kn1o3",
+      "name": "«Отрекшийся»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "96klw",
+      "name": "«Отступник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "g40op",
+      "name": "«Охотник на уток»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "n4g01",
+      "name": "«Падальщик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "m02vk",
+      "name": "«Память металла»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "4q2rl",
+      "name": "«Первопроходец»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "j5944",
+      "name": "«Перерожденный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "okyd4",
+      "name": "«Печь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "2odnv",
+      "name": "«Плейбой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "6wlq6",
+      "name": "«Погонщик»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "lyl22",
+      "name": "«Погоня»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "g496g",
+      "name": "«Подражание»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "m01dr",
+      "name": "«Подрывник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "dmpqn",
+      "name": "«Подснежник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "g4w3g",
+      "name": "«Пожарный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "7lomr",
+      "name": "«Покровник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "5l714",
+      "name": "«Полураспад»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "n4gdw",
+      "name": "«Полый охотник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "6wrrn",
+      "name": "«Посейдон»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "7lokr",
+      "name": "«Последний богатырь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "y30ww",
+      "name": "«Посредник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "4q01j",
+      "name": "«Посудина»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "zz75n",
+      "name": "«Предупреждение»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "dmqqg",
+      "name": "«Презренный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "p65d5",
+      "name": "«Претендент»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "4q31n",
+      "name": "«Продавец воздуха»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "4q32n",
+      "name": "«Проклятое ружье»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "5l3n0",
+      "name": "«Пролом»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "m0ym7",
+      "name": "«Промерзшая сталь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "vjmdg",
+      "name": "«Пророк»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "g4pmp",
+      "name": "«Прорыв Изнанки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "6w7zy",
+      "name": "«Протокол 0»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "1r6pq",
+      "name": "«Прототип»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "n45vw",
+      "name": "«Псих»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "0rmgd",
+      "name": "«Пятница»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив контейнера"
+    },
+    {
+      "id": "2ogqm",
+      "name": "«Равноденствие»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "0r94r",
+      "name": "«Радист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "kn503",
+      "name": "«Разведчик» группы «Хорс»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "6w236",
+      "name": "«Рейдер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "96m9q",
+      "name": "«Родной двор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "zzoln",
+      "name": "«Русая прядь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "wjz7o",
+      "name": "«Рык»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "p6n32",
+      "name": "«Рэмбо»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "n4pp9",
+      "name": "«Саламандра»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "m02wr",
+      "name": "«Сбой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "wjm2d",
+      "name": "«Сверхзвуковой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "2od6m",
+      "name": "«Сквид»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "qjn2k",
+      "name": "«Сколопендра»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "6wrwp",
+      "name": "«Скорая»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "7lojr",
+      "name": "«Следящий»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "vjr27",
+      "name": "«Служба»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "0r9zr",
+      "name": "«Снегоступ»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "g4pn5",
+      "name": "«Собиратель душ»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик контейнера"
+    },
+    {
+      "id": "4q54l",
+      "name": "«Соболь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "y3orw",
+      "name": "«Сотник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "3grn1",
+      "name": "«Спасатель»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "n4nm3",
+      "name": "«Спецзаказ»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "n45lw",
+      "name": "«Спецохрана»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "p6w05",
+      "name": "«Спецохрана»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "kn1k3",
+      "name": "«Спецтехника»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "1r6nq",
+      "name": "«ССОП»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "rw63v",
+      "name": "«Стальной оберег»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "qj4m9",
+      "name": "«Стальной охотник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "qjvv4",
+      "name": "«Ствол Большого Мальчика»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "7l2vr",
+      "name": "«Стервятник»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "5l644",
+      "name": "«Страж» группы «Норд-22»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "zz0r9",
+      "name": "«Страж» группы «Норд»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1r471",
+      "name": "«Стрекот Изнанки»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "96mwq",
+      "name": "«Счастливый билет»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "qjn4k",
+      "name": "«Таежный ветер»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "qj3z9",
+      "name": "«Танк» группы «Хорс»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "okvv5",
+      "name": "«Танцор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "knzlv",
+      "name": "«Теневой вектор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "zz7g9",
+      "name": "«Тиаци»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "4q00j",
+      "name": "«Токсин»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "g40vn",
+      "name": "«Торпедист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "p6r1d",
+      "name": "«Точка кипения»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "oknm0",
+      "name": "«Точка нуля»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "m020y",
+      "name": "«Триумфатор»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "okvq4",
+      "name": "«Тронутый»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "6wlnp",
+      "name": "«Трофейный»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "7lrn9",
+      "name": "«Турист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "g49qg",
+      "name": "«Укротитель Бурана»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "ly97q",
+      "name": "«Улыбака»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "j5lol",
+      "name": "«Уникальная снежинка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "rwk3l",
+      "name": "«Утечка криогена»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "g4w7g",
+      "name": "«Уцелевший»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "m01ly",
+      "name": "«Фантомное лезвие»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "vjrqg",
+      "name": "«Фриц»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "1r1zq",
+      "name": "«Хозяин вьюги»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "dm6d9",
+      "name": "«Хозяин Зимнего леса»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "6w2n6",
+      "name": "«Хоккеист»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "0ry5r",
+      "name": "«Холодная голова»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "2o3n6",
+      "name": "«Холодный FAL»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "ly521",
+      "name": "«Хорда»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "m0yz7",
+      "name": "«Хранитель Байкала»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "m0zjr",
+      "name": "«Хранитель Оазиса»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "lygnq",
+      "name": "«Хранитель»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "wj0qd",
+      "name": "«Хранитель» группы «Норд-22»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "y30lw",
+      "name": "«Хранитель» группы «Норд»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1rdq1",
+      "name": "«Хребет»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "y3770",
+      "name": "«Хренорезка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "qj419",
+      "name": "«Цельнометаллический»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Уникальное оформление"
+    },
+    {
+      "id": "ly9qk",
+      "name": "«Циркуль»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "qj3dj",
+      "name": "«Черное перо»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "j5zy0",
+      "name": "«Честная конкуренция»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "rwr2z",
+      "name": "«Чужая улица»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "j5gl6",
+      "name": "«ШАК Рынка»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "96kjw",
+      "name": "«Шатун»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "96m5z",
+      "name": "«Шипы»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "rw6nl",
+      "name": "«Щука»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "j5zr4",
+      "name": "«Экспедиция-23»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1r4j1",
+      "name": "«Эол»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "1rdjr",
+      "name": "«Якорь»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "j5g96",
+      "name": "«Ящеробой»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "kn5d3",
+      "name": "Барыга Черного Рынка",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "m017r",
+      "name": "Блаженный Диггер",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "ly9dq",
+      "name": "Бронекостюм «Бурав»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "m0y27",
+      "name": "Контрабандный Арсенал",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "g4pwp",
+      "name": "Новогодний FAMAS",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "ly5g1",
+      "name": "Новогодний Glock",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "3g3ng",
+      "name": "Обр. №47",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "4q5yl",
+      "name": "Оперативник Черного Рынка",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "knlvj",
+      "name": "Оплавленный MK47",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "qjvg4",
+      "name": "Оплавленный MP7",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "j5lvl",
+      "name": "Оплавленный «Cервал»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "0rj31",
+      "name": "Пернач Майора",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "qj369",
+      "name": "С.К.И.Ф.",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "vjmwg",
+      "name": "Серия «Наследие Империи»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "zz72k",
+      "name": "Серия «Прозрение»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "g40mn",
+      "name": "Серия «Служивый»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив оружия"
+    },
+    {
+      "id": "dmzn9",
+      "name": "Серия «Цельнометаллический»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "9607l",
+      "name": "Скин «Чистое золото»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Скин"
+    },
+    {
+      "id": "wjzoo",
+      "name": "СР-1-10 Черного Рынка",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "5l621",
+      "name": "Укус Обращенного",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик ножа"
+    },
+    {
+      "id": "okz74",
+      "name": "Фрактал",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "7lr4r",
+      "name": "Фракционный покрас",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Мотив брони"
+    },
+    {
+      "id": "rwpr5",
+      "name": "Шустрый АК-15",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик оружия"
+    },
+    {
+      "id": "rw67l",
+      "name": "Экзокостюм «Sirius G-12»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "j5zd4",
+      "name": "Экзокостюм «Tejat Core-2»",
+      "group": "cosmetics",
+      "sheet": "Облики и скины",
+      "subtype": "Облик брони"
+    },
+    {
+      "id": "1ryv6",
+      "name": "Камуфляж «A-TACS AU»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "1r6mr",
+      "name": "Камуфляж «A-TACS AU»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "96ov0",
+      "name": "Камуфляж «A-TACS FG»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "9620q",
+      "name": "Камуфляж «A-TACS FG»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "wjyqp",
+      "name": "Камуфляж «A-TACS WN»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "wjmoz",
+      "name": "Камуфляж «A-TACS WN»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "4qjvp",
+      "name": "Камуфляж «Belgian Jigsaw Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "4q2mj",
+      "name": "Камуфляж «Belgian Jigsaw Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "wjypp",
+      "name": "Камуфляж «Belgian Jigsaw»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "wjmvz",
+      "name": "Камуфляж «Belgian Jigsaw»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "5ljvg",
+      "name": "Камуфляж «Digital-A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "5l70o",
+      "name": "Камуфляж «Digital-A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "y36pz",
+      "name": "Камуфляж «Digital-B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "y3ov0",
+      "name": "Камуфляж «Digital-B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "7ldp3",
+      "name": "Камуфляж «DPM Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "7l209",
+      "name": "Камуфляж «DPM Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "6wjpj",
+      "name": "Камуфляж «DPM Iranian Guard»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "6w2dn",
+      "name": "Камуфляж «DPM Iranian Guard»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "96op0",
+      "name": "Камуфляж «DPM Kuwaiti Police»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "9622q",
+      "name": "Камуфляж «DPM Kuwaiti Police»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "1ry36",
+      "name": "Камуфляж «DPM OJ»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "1r66r",
+      "name": "Камуфляж «DPM OJ»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "g4z20",
+      "name": "Камуфляж «DPM Oman»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "g4wwn",
+      "name": "Камуфляж «DPM Oman»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "zzn92",
+      "name": "Камуфляж «DPM PECOC»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "zz66k",
+      "name": "Камуфляж «DPM PECOC»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "5ljpg",
+      "name": "Камуфляж «DPM Red Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "5l77o",
+      "name": "Камуфляж «DPM Red Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "y36mz",
+      "name": "Камуфляж «DPM Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "y3oo0",
+      "name": "Камуфляж «DPM Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "y36lz",
+      "name": "Камуфляж «DPM White»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "y3o70",
+      "name": "Камуфляж «DPM White»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "wjyrp",
+      "name": "Камуфляж «DPM Woodland A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "wjmmz",
+      "name": "Камуфляж «DPM Woodland A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "4qjpp",
+      "name": "Камуфляж «DPM Woodland B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "4q22j",
+      "name": "Камуфляж «DPM Woodland B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "rw90g",
+      "name": "Камуфляж «ERDL ARVN Red»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "rwkyz",
+      "name": "Камуфляж «ERDL ARVN Red»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "0r6vd",
+      "name": "Камуфляж «ERDL ARVN SV»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "0rymk",
+      "name": "Камуфляж «ERDL ARVN SV»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "m0nkj",
+      "name": "Камуфляж «ERDL ARVN Yellow»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "m0z9k",
+      "name": "Камуфляж «ERDL ARVN Yellow»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "ok6jo",
+      "name": "Камуфляж «ERDL Red»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "okyg5",
+      "name": "Камуфляж «ERDL Red»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "n4oz6",
+      "name": "Камуфляж «ERDL Stinger»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "n4519",
+      "name": "Камуфляж «ERDL Stinger»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "p6oy6",
+      "name": "Камуфляж «ERDL Streetfighter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "p6wzd",
+      "name": "Камуфляж «ERDL Streetfighter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "vj5ln",
+      "name": "Камуфляж «ERDL Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "vjmv7",
+      "name": "Камуфляж «ERDL Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "dm925",
+      "name": "Камуфляж «ERDL USCM»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "dmz4g",
+      "name": "Камуфляж «ERDL USCM»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "zznr2",
+      "name": "Камуфляж «ERDL Winter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "zz67k",
+      "name": "Камуфляж «ERDL Winter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "2ow70",
+      "name": "Камуфляж «ERDL Woodland»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "2o4mv",
+      "name": "Камуфляж «ERDL Woodland»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "vj5kn",
+      "name": "Камуфляж «Flecktarn Forest»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "vjmm7",
+      "name": "Камуфляж «Flecktarn Forest»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "dm9w5",
+      "name": "Камуфляж «Flecktarn Frost»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "dmzzg",
+      "name": "Камуфляж «Flecktarn Frost»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "p6og6",
+      "name": "Камуфляж «Flecktarn Suburban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "p6wwd",
+      "name": "Камуфляж «Flecktarn Suburban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "n4o96",
+      "name": "Камуфляж «Flecktarn»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "n4559",
+      "name": "Камуфляж «Flecktarn»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "g4zg0",
+      "name": "Камуфляж «Hexagon-A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "g4wjn",
+      "name": "Камуфляж «Hexagon-A»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "zznp2",
+      "name": "Камуфляж «Hexagon-B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "zz6vk",
+      "name": "Камуфляж «Hexagon-B»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "96ol0",
+      "name": "Камуфляж «Hexagon-C»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "962mq",
+      "name": "Камуфляж «Hexagon-C»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "kn290",
+      "name": "Камуфляж «Hexcam Arid»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "kn11j",
+      "name": "Камуфляж «Hexcam Arid»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "4qjwp",
+      "name": "Камуфляж «Hexcam BX»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "4q20j",
+      "name": "Камуфляж «Hexcam BX»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "qjpw6",
+      "name": "Камуфляж «Hexcam Jungle»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "qj444",
+      "name": "Камуфляж «Hexcam Jungle»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "lyo1j",
+      "name": "Камуфляж «Hexcam Mist»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "lygg2",
+      "name": "Камуфляж «Hexcam Mist»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "j5w27",
+      "name": "Камуфляж «Hexcam OPFOR»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "j599l",
+      "name": "Камуфляж «Hexcam OPFOR»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "j5w67",
+      "name": "Камуфляж «M90 Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "j59jl",
+      "name": "Камуфляж «M90 Desert»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "qjpr6",
+      "name": "Камуфляж «M90 Night»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "qj454",
+      "name": "Камуфляж «M90 Night»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "1ryz6",
+      "name": "Камуфляж «M90 Threat»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "1r6dr",
+      "name": "Камуфляж «M90 Threat»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "lyo4j",
+      "name": "Камуфляж «M90 Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "lygp2",
+      "name": "Камуфляж «M90 Urban»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "g4zq0",
+      "name": "Камуфляж «M90 Winter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "g4w0n",
+      "name": "Камуфляж «M90 Winter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "kn2w0",
+      "name": "Камуфляж «M90»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "kn1jj",
+      "name": "Камуфляж «M90»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "3g2pz",
+      "name": "Камуфляж «Multicam»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "3gkm1",
+      "name": "Камуфляж «Multicam»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "0r6pd",
+      "name": "Камуфляж «VolumeHex Dune»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "0ryyk",
+      "name": "Камуфляж «VolumeHex Dune»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "5lj4g",
+      "name": "Камуфляж «VolumeHex Flake»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "5l7do",
+      "name": "Камуфляж «VolumeHex Flake»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "rw94g",
+      "name": "Камуфляж «VolumeHex Flora»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "rwkkz",
+      "name": "Камуфляж «VolumeHex Flora»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "m0ngj",
+      "name": "Камуфляж «VolumeHex Wave»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "m0zzk",
+      "name": "Камуфляж «VolumeHex Wave»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "dm9qn",
+      "name": "Камуфляж «Амеба» обр. 1942 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "dmzy2",
+      "name": "Камуфляж «Амеба» обр. 1942 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "g4zmp",
+      "name": "Камуфляж «Белорусская цифра»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "g4w15",
+      "name": "Камуфляж «Белорусская цифра»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "g4z0p",
+      "name": "Камуфляж «Березка»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "g4wk5",
+      "name": "Камуфляж «Березка»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "vj5rd",
+      "name": "Камуфляж «Березка» обр. 1943 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "vjm3p",
+      "name": "Камуфляж «Березка» обр. 1943 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "1ry71",
+      "name": "Камуфляж «Буря»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "1r6l2",
+      "name": "Камуфляж «Буря»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "1ryd1",
+      "name": "Камуфляж «Бутан - Скалистый берег»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "1r6o2",
+      "name": "Камуфляж «Бутан - Скалистый берег»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "96o9z",
+      "name": "Камуфляж «Бутан - Снег»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "962zy",
+      "name": "Камуфляж «Бутан - Снег»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "96omz",
+      "name": "Камуфляж «Бутан»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "9623y",
+      "name": "Камуфляж «Бутан»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "qjpvk",
+      "name": "Камуфляж «Волна»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "qj4q3",
+      "name": "Камуфляж «Волна»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "m0n27",
+      "name": "Камуфляж «Гелетейка»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "m0zq2",
+      "name": "Камуфляж «Гелетейка»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "ok6v0",
+      "name": "Камуфляж «Городской четырехцветный»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "okypm",
+      "name": "Камуфляж «Городской четырехцветный»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "p6or2",
+      "name": "Камуфляж «Гравий»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "p6wq4",
+      "name": "Камуфляж «Гравий»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "y362o",
+      "name": "Камуфляж «Гряда»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "y3o03",
+      "name": "Камуфляж «Гряда»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "kn2lv",
+      "name": "Камуфляж «Дюна»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "kn1pp",
+      "name": "Камуфляж «Дюна»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "kn2mv",
+      "name": "Камуфляж «Ельник»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "kn15p",
+      "name": "Камуфляж «Ельник»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "wjyoo",
+      "name": "Камуфляж «Жаба - белый»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "wjml3",
+      "name": "Камуфляж «Жаба - белый»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "y367o",
+      "name": "Камуфляж «Жаба»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "y3on3",
+      "name": "Камуфляж «Жаба»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "j5wl6",
+      "name": "Камуфляж «Излом»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "j59qg",
+      "name": "Камуфляж «Излом»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "2own6",
+      "name": "Камуфляж «Пальмовая амеба»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "2o405",
+      "name": "Камуфляж «Пальмовая амеба»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "5ljn0",
+      "name": "Камуфляж «Поле»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "5l76q",
+      "name": "Камуфляж «Поле»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "n4op3",
+      "name": "Камуфляж «Русская цифра»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "n45w2",
+      "name": "Камуфляж «Русская цифра»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "3g2ng",
+      "name": "Камуфляж «Северный склон»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "3gkq5",
+      "name": "Камуфляж «Северный склон»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "lyol1",
+      "name": "Камуфляж «Скол»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "lygro",
+      "name": "Камуфляж «Скол»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "4qjnn",
+      "name": "Камуфляж «Спад»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "4q25o",
+      "name": "Камуфляж «Спад»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "0r631",
+      "name": "Камуфляж «Спектр - почва»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "0ryly",
+      "name": "Камуфляж «Спектр - почва»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "rw9r5",
+      "name": "Камуфляж «Спектр»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "rwkvy",
+      "name": "Камуфляж «Спектр»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "5ljd0",
+      "name": "Камуфляж «Сурпат - Городской шум»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "5l7oq",
+      "name": "Камуфляж «Сурпат - Городской шум»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "zzn7n",
+      "name": "Камуфляж «Сурпат»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "zz6km",
+      "name": "Камуфляж «Сурпат»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "4qj0n",
+      "name": "Камуфляж «Флора»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "4q27o",
+      "name": "Камуфляж «Флора»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "6wj6y",
+      "name": "Камуфляж «Хлопья»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "6w290",
+      "name": "Камуфляж «Хлопья»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "7ldn7",
+      "name": "Камуфляж «Хуртовина»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "7l21j",
+      "name": "Камуфляж «Хуртовина»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "wjy7o",
+      "name": "Камуфляж «Цифровой тигр»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж оружия"
+    },
+    {
+      "id": "wjm03",
+      "name": "Камуфляж «Цифровой тигр»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Камуфляж брони"
+    },
+    {
+      "id": "qj4lj",
+      "name": "Краска для брони «Белая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "y3vrk",
+      "name": "Краска для брони «Голубая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "zzvmy",
+      "name": "Краска для брони «Желтая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "5l0m1",
+      "name": "Краска для брони «Зеленая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "rwklv",
+      "name": "Краска для брони «Коричневая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "1rmwg",
+      "name": "Краска для брони «Красная»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "0ryw9",
+      "name": "Краска для брони «Мужественный розовый»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "lygwk",
+      "name": "Краска для брони «Оливковая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "g4j76",
+      "name": "Краска для брони «Оранжевая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "m0zwy",
+      "name": "Краска для брони «Серая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "wjvk2",
+      "name": "Краска для брони «Синяя»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "4qmrr",
+      "name": "Краска для брони «Фиолетовая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "j59p0",
+      "name": "Краска для брони «Хаки»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "kn1yy",
+      "name": "Краска для брони «Черная»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Краска для брони"
+    },
+    {
+      "id": "qjpn4",
+      "name": "Оружейная краска «Белая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "g40wn",
+      "name": "«Легенда»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y36y0",
+      "name": "Оружейная краска «Голубая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "zznok",
+      "name": "Оружейная краска «Желтая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "5lj3o",
+      "name": "Оружейная краска «Зеленая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "96o1q",
+      "name": "Оружейная краска «Золотая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "rw9pz",
+      "name": "Оружейная краска «Коричневая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "1ry4r",
+      "name": "Оружейная краска «Красная»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "lyo52",
+      "name": "Оружейная краска «Оливковая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "g4zpn",
+      "name": "Оружейная краска «Оранжевая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "0r6jk",
+      "name": "Оружейная краска «Розовая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "m0nyk",
+      "name": "Оружейная краска «Серая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "wjyzz",
+      "name": "Оружейная краска «Синяя»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "4qj3j",
+      "name": "Оружейная краска «Фиолетовая»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "j5wgl",
+      "name": "Оружейная краска «Хаки»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "kn2zj",
+      "name": "Оружейная краска «Черная»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Оружейная краска"
+    },
+    {
+      "id": "3g2yz",
+      "name": "Трофейный камуфляж «Erbsenmuster»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "3gkk1",
+      "name": "Трофейный камуфляж «Erbsenmuster»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "7ldq3",
+      "name": "Трофейный камуфляж «Luft Splinter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "7l229",
+      "name": "Трофейный камуфляж «Luft Splinter»",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "6wjkj",
+      "name": "Трофейный камуфляж «Sumpfmuster» обр. 1943 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "6w22n",
+      "name": "Трофейный камуфляж «Sumpfmuster» обр. 1943 г.",
+      "group": "paint",
+      "sheet": "Краски",
+      "subtype": "Трофейный камуфляж"
+    },
+    {
+      "id": "4q02j",
+      "name": "«Red Autumn»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "1rd6r",
+      "name": "«Адское пекло»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "5ldno",
+      "name": "«Блаженный» АКС-74У",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "1rddr",
+      "name": "«Головорез»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "96m2q",
+      "name": "«Драгоценность Оазиса»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "5ld7o",
+      "name": "«Коллекционер»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "5lddo",
+      "name": "«Морозный tigor»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "rwrkz",
+      "name": "«Накал»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "wjomz",
+      "name": "«Растаман»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "zz77k",
+      "name": "«Ржавчина»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "lylg2",
+      "name": "«Самодел»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y37o0",
+      "name": "«Сосна»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "2od4v",
+      "name": "«Тестовый образец»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "4k5gr",
+      "name": "Блок данных «Альфа»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "dr61j",
+      "name": "Блок данных «Бета»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y409k",
+      "name": "Блок данных «Гамма»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "olzo6",
+      "name": "Блок данных «Дельта»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "191w2",
+      "name": "Блок данных «Дигамма»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y4y33",
+      "name": "Блок данных «Лямбда»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "j0w96",
+      "name": "Дешевые запчасти",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "wjlrd",
+      "name": "Дешевые инструменты",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "gn956",
+      "name": "Камень Жмых-Вжух-Плюх",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "4k3qo",
+      "name": "Концентрированная лимбоплазма",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y40kk",
+      "name": "Крупный рассольник",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "olz36",
+      "name": "Моток медной проволоки",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "77oy6",
+      "name": "Остатки сигнального процессора",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "gn976",
+      "name": "Очищенное вещество 07270",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "009n9",
+      "name": "Полыхающий срачник",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "gn975",
+      "name": "Портативный квантовый генератор",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "y3nmw",
+      "name": "Продвинутые запчасти",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "4q7pl",
+      "name": "Продвинутые инструменты",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "9dk7y",
+      "name": "Пси-маячок",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "q03mj",
+      "name": "Ретранслятор «Альфа»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "34zvl",
+      "name": "Ретранслятор «Бета»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "4k5dr",
+      "name": "Ретранслятор «Гамма»",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "l0og1",
+      "name": "Стандартные запчасти",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "qjqw9",
+      "name": "Стандартные инструменты",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "00w01",
+      "name": "Схрон ветерана",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "mrwr7",
+      "name": "Схрон мастера",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "gnpr5",
+      "name": "Темный Лимб",
+      "group": "other",
+      "sheet": "Прочее",
+      "subtype": "Прочий предмет"
+    },
+    {
+      "id": "151q",
+      "name": "Детектор широкого диапазона САК-2",
+      "group": "device",
+      "sheet": "Детекторы",
+      "subtype": "Детекторы"
+    },
+    {
+      "id": "g69g",
+      "name": "Детектор широкого диапазона «PIONEER-3»",
+      "group": "device",
+      "sheet": "Детекторы",
+      "subtype": "Детекторы"
+    },
+    {
+      "id": "6wl06",
+      "name": "«Йети»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "g4976",
+      "name": "«Морозная сталь»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "knzvv",
+      "name": "«Снежная история»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "qjngk",
+      "name": "«Морозостойкий»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "n4py3",
+      "name": "«Крокодил»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "p6r42",
+      "name": "«Сингулярность»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "vjr9d",
+      "name": "«Народное»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "dmqon",
+      "name": "«Слоты»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "2od26",
+      "name": "«Блаженная охота»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "3gr7g",
+      "name": "«Алые воды»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "7lr67",
+      "name": "«Крестоносец»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "6wrvy",
+      "name": "«Небесный атлас»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "96mvz",
+      "name": "«Ядерный закат»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "1rdv1",
+      "name": "«Гиена»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "p6r05",
+      "name": "«Холодный расчет»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969vq",
+      "name": "Chiappa Rhino",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96wvq",
+      "name": "Старая лопата",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zzlpk",
+      "name": "Танто Первопроходца",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0vkk",
+      "name": "«Черный копатель»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmv0g",
+      "name": "Ножницы",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7l569",
+      "name": "Нож Смотрителя",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y3p73",
+      "name": "Рукоятка «Стальная хватка»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Обвесы и модули"
+    },
+    {
+      "id": "vjp97",
+      "name": "Прицел «Зоркий глаз»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Обвесы и модули"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Сезонный пропуск",
+      "group": "battlepass",
+      "sheet": "Боевой пропуск",
+      "subtype": "Обычный"
+    },
+    {
+      "name": "Сезонный пропуск + 20 уровней",
+      "group": "battlepass",
+      "sheet": "Боевой пропуск",
+      "subtype": "+20 уровней"
+    },
+    {
+      "name": "Сезонный пропуск + 50 уровней",
+      "group": "battlepass",
+      "sheet": "Боевой пропуск",
+      "subtype": "+50 уровней"
+    }
+  ],
+  "duplicates": [
+    {
+      "id": "gdj6",
+      "from": "Оружие",
+      "to": "Детекторы"
+    }
+  ]
+}

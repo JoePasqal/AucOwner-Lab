@@ -1,0 +1,1783 @@
+{
+  "version": 1,
+  "source": "Explicit user exclusions from screenshots dated 2026-11-03 and 2026-11-04; match Item ID only; higher priority than catalog workbook",
+  "items": [
+    {
+      "id": "969kl",
+      "name": "«Воздухан»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173740).png"
+      ]
+    },
+    {
+      "id": "1rjvr",
+      "name": "«Гладиус»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173740).png"
+      ]
+    },
+    {
+      "id": "dmvvg",
+      "name": "«Друг болотника»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173740).png"
+      ]
+    },
+    {
+      "id": "p614d",
+      "name": "«Катран-1»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173740).png"
+      ]
+    },
+    {
+      "id": "vj447",
+      "name": "«Криомансер»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173740).png",
+        "image(20261103-173748).png"
+      ]
+    },
+    {
+      "id": "n42q9",
+      "name": "«Лепесток»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173748).png"
+      ]
+    },
+    {
+      "id": "wj6m3",
+      "name": "«Огниво»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173806).png"
+      ]
+    },
+    {
+      "id": "0rqkk",
+      "name": "«Пламенный привет»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173806).png"
+      ]
+    },
+    {
+      "id": "96w5q",
+      "name": "«Рвач»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173806).png"
+      ]
+    },
+    {
+      "id": "6wz1n",
+      "name": "«Флюорит»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "knv1p",
+      "name": "«Хладомет»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "4q12o",
+      "name": "«Хладорез»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "7l5g9",
+      "name": "«Эндшпиль»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "96my0",
+      "name": "АЛК-22 «Стрекоза»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "g4v2p",
+      "name": "Атам",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173819).png"
+      ]
+    },
+    {
+      "id": "2olnv",
+      "name": "Бита с гвоздями",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173827).png"
+      ]
+    },
+    {
+      "id": "qjgr4",
+      "name": "Боевой топор Русов",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173827).png"
+      ]
+    },
+    {
+      "id": "zzllk",
+      "name": "Бритва",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173827).png"
+      ]
+    },
+    {
+      "id": "ok995",
+      "name": "Диверсионный нож",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173833).png"
+      ]
+    },
+    {
+      "id": "6wzzn",
+      "name": "Едкая пила",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173833).png"
+      ]
+    },
+    {
+      "id": "vj497",
+      "name": "Казачья шашка",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "n4229",
+      "name": "Керамбит из когтя",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "n42y9",
+      "name": "Керамбит Steel Tiger",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "y3jj0",
+      "name": "Кислотная бритва",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "2ollv",
+      "name": "Классический M9",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "m0v5k",
+      "name": "Костяной нож",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173838).png"
+      ]
+    },
+    {
+      "id": "96wwq",
+      "name": "Кусок трубы",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "0rq2k",
+      "name": "Ледоруб",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "knvvj",
+      "name": "Ледяной кукри",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "qjgg4",
+      "name": "Ледяной ледоруб",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "ok9w5",
+      "name": "Мизерикорд",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "ok9j5",
+      "name": "Морозная бритва",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173846).png"
+      ]
+    },
+    {
+      "id": "7lnk7",
+      "name": "МЦ-116М",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "1rjqr",
+      "name": "Мясницкий крюк",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "3g991",
+      "name": "Мясницкий нож",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "4q11j",
+      "name": "Нож из шипа",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "7l559",
+      "name": "Нож с обратным хватом",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "zzlvm",
+      "name": "Огнемет",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173852).png"
+      ]
+    },
+    {
+      "id": "5lggo",
+      "name": "Огненная бритва",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "rw26v",
+      "name": "ОТЛ-03 «Карбач»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "zz7q9",
+      "name": "ОЦ-14М «Разряд»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "969mq",
+      "name": "ПБ",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "zz2pn",
+      "name": "ПММ",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "6wrqj",
+      "name": "Потертый K2",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "m0m7j",
+      "name": "ПП «Орех»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "wj66z",
+      "name": "Прижигатель",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "4qnyn",
+      "name": "ПТРД-М",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "zz22k",
+      "name": "Р-92",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "g4vj5",
+      "name": "РГ-6",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "96w1y",
+      "name": "РГМ-40 «Кастет»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173909).png"
+      ]
+    },
+    {
+      "id": "rwzqz",
+      "name": "Ритуальный топор",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173916).png"
+      ]
+    },
+    {
+      "id": "zzl6m",
+      "name": "РПГ-7",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173916).png"
+      ]
+    },
+    {
+      "id": "wj7nd",
+      "name": "РПЛ-20",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173920).png"
+      ]
+    },
+    {
+      "id": "g4vvn",
+      "name": "Саперная лопата",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173920).png"
+      ]
+    },
+    {
+      "id": "5lgvo",
+      "name": "Синобигатана",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173920).png"
+      ]
+    },
+    {
+      "id": "5wd1",
+      "name": "СН-2 «Нога»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173930).png"
+      ]
+    },
+    {
+      "id": "yw7k",
+      "name": "СН-2у «Ножка»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173930).png"
+      ]
+    },
+    {
+      "id": "wj71z",
+      "name": "СР-1 «Гюрза»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173930).png"
+      ]
+    },
+    {
+      "id": "rw2zz",
+      "name": "СР-1-10",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173930).png"
+      ]
+    },
+    {
+      "id": "lyvv2",
+      "name": "Твичер",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173939).png"
+      ]
+    },
+    {
+      "id": "7l5n9",
+      "name": "Тесак",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173939).png"
+      ]
+    },
+    {
+      "id": "j5vvl",
+      "name": "Тесак военсталов",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173939).png"
+      ]
+    },
+    {
+      "id": "m0vmk",
+      "name": "Топор",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173939).png"
+      ]
+    },
+    {
+      "id": "7lrm3",
+      "name": "Старый FN FAL",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173947).png"
+      ]
+    },
+    {
+      "id": "p611d",
+      "name": "Шипастая дубинка",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173947).png"
+      ]
+    },
+    {
+      "id": "qj2zk",
+      "name": "AA-12",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "m02jr",
+      "name": "AAC Honey Badger",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "j5lm4",
+      "name": "Beretta ARX-160",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "j5ly4",
+      "name": "Bren",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "7lno6",
+      "name": "CheyTac M200 Intervention",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "dmjog",
+      "name": "Cobra Two-Tone",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "3gnl1",
+      "name": "CR-72",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "4qn7r",
+      "name": "CR-380",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "0r211",
+      "name": "Crye Precision SIX12",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "4qnnj",
+      "name": "CZ 75 FA",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "vj2zd",
+      "name": "DSA-58",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "j5od6",
+      "name": "FAMAS G2",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-173959).png"
+      ]
+    },
+    {
+      "id": "ly2d1",
+      "name": "FAMAS G2 SG",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "j5oq0",
+      "name": "FG-42 «Хлыст»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "5lnw0",
+      "name": "FN FAL",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "qj26k",
+      "name": "FN SCAR SSR",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "j5or6",
+      "name": "Glock 18C",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "vj297",
+      "name": "Glock 18X",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174007).png"
+      ]
+    },
+    {
+      "id": "5ln40",
+      "name": "LR-300",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174012).png"
+      ]
+    },
+    {
+      "id": "qj2l9",
+      "name": "M60E4",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174012).png"
+      ]
+    },
+    {
+      "id": "6w61n",
+      "name": "Magpul FMG-9",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174012).png"
+      ]
+    },
+    {
+      "id": "rw2d5",
+      "name": "McMillan CS5",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174012).png"
+      ]
+    },
+    {
+      "id": "5lnq4",
+      "name": "MG 3",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "lylqq",
+      "name": "MG-34",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "4q0gl",
+      "name": "MK47 Mutant",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "dmjz2",
+      "name": "Pancor Jackhammer",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "6w6lp",
+      "name": "PzB 38",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "96m4w",
+      "name": "QBZ-191 «Буревестник»",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "7lnj7",
+      "name": "SA-58 CTC",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "okmym",
+      "name": "SIX12 первопроходцев Севера",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "p63g2",
+      "name": "Steyr AUG A1",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "zz7q2",
+      "name": "Steyr AUG A3 9mm XS",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "0r3or",
+      "name": "StG-44",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "2onjv",
+      "name": "Tec-DC9",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174022).png"
+      ]
+    },
+    {
+      "id": "y32nk",
+      "name": "WA2000",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174027).png"
+      ]
+    },
+    {
+      "id": "rwz0z",
+      "name": "ZIVCAS Valor",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174027).png"
+      ]
+    },
+    {
+      "id": "lyv42",
+      "name": "ZIVCAS Zeus-77",
+      "group": "weapon",
+      "screenshots": [
+        "image(20261103-174027).png"
+      ]
+    },
+    {
+      "id": "6w0p0",
+      "name": "«Гражданин»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175002).png"
+      ]
+    },
+    {
+      "id": "ly30j",
+      "name": "«Долгожитель»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175002).png"
+      ]
+    },
+    {
+      "id": "2oq75",
+      "name": "«Незнакомец»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "96npy",
+      "name": "«Полярник»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "zzy6y",
+      "name": "Бандитский «Крот»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "g4yw6",
+      "name": "Бандитский кожак",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "0r429",
+      "name": "Бандитский костюм",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "1rkz2",
+      "name": "Бронекостюм «Армай»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "1rk32",
+      "name": "Бронекостюм «Кварц»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "zzyjk",
+      "name": "Бронекостюм «КЗ-2»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "j5krg",
+      "name": "Бронекостюм «Призрачный охотник»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "g4y25",
+      "name": "Бронекостюм «Скиталец»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175018).png"
+      ]
+    },
+    {
+      "id": "knqmy",
+      "name": "Бандитский плащ",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175023).png"
+      ]
+    },
+    {
+      "id": "knqly",
+      "name": "Броня репортера",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "1rk7g",
+      "name": "ЗК-1 «Отмычка»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "wjgq3",
+      "name": "КИМ-85Д",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "ok096",
+      "name": "КИМ-122 «Аметист»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "n4r21",
+      "name": "КИМ-Х «АТЛАС»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "qjo2j",
+      "name": "Комбинезон «Аврора»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175033).png"
+      ]
+    },
+    {
+      "id": "rwnzv",
+      "name": "КИМ-105 «Топаз»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175037).png"
+      ]
+    },
+    {
+      "id": "0r4q9",
+      "name": "КИМ-113 «Иолит»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175037).png"
+      ]
+    },
+    {
+      "id": "m06vy",
+      "name": "КИМ-116 «Изумруд»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175037).png"
+      ]
+    },
+    {
+      "id": "0r4gy",
+      "name": "Костюм «Экспедиция»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "2oqnl",
+      "name": "Костюм АО-1 «Бродяга»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "96n2l",
+      "name": "Куртка",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "dmgjj",
+      "name": "Лечебный «Комбат»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "dmgw2",
+      "name": "Маскировочный костюм",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "y35q0",
+      "name": "Пальто со шляпой",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "4ql0r",
+      "name": "Плащ",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "5lr71",
+      "name": "Сталкерская кожанка",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "vj1kp",
+      "name": "Таинственный незнакомец",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "p6my4",
+      "name": "Теплый свитер",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "ly3w1",
+      "name": "Экзоброня «Антарес»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "5l1q0",
+      "name": "Экзоброня «Гектор»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175050).png"
+      ]
+    },
+    {
+      "id": "g4yq5",
+      "name": "Экзоброня «Гренадер»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175057).png"
+      ]
+    },
+    {
+      "id": "p6mg4",
+      "name": "Экзоброня «Крысолов»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175057).png"
+      ]
+    },
+    {
+      "id": "n4363",
+      "name": "Экзоброня «Куница»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175057).png"
+      ]
+    },
+    {
+      "id": "qjoz3",
+      "name": "Экзоброня «Медведь»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175057).png"
+      ]
+    },
+    {
+      "id": "g43rp",
+      "name": "Экзоброня JD ZIVCAS 2A",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175102).png"
+      ]
+    },
+    {
+      "id": "m03w7",
+      "name": "Экзоброня ZIVCAS M2-C",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175107).png"
+      ]
+    },
+    {
+      "id": "zzy9m",
+      "name": "Экзоскелет «Абориген»",
+      "group": "armor",
+      "screenshots": [
+        "image(20261103-175107).png"
+      ]
+    },
+    {
+      "id": "kn9vp",
+      "name": "Барабанный магазин для ПМ",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073412).png"
+      ]
+    },
+    {
+      "id": "7lprj",
+      "name": "Барабанный магазин Scorpion",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "ok5p4",
+      "name": "Глушитель «Торопыжка»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "j52q4",
+      "name": "Глушитель МЦ-558",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "p6yq5",
+      "name": "Глушитель Knight Nord",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "g49v0",
+      "name": "Гранатомет для ОЦ-14 «Гроза»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "6wpy6",
+      "name": "ДТК «Окоем»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "dm259",
+      "name": "ДТК Кочевник 9",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "ok544",
+      "name": "ДТК QD556 Sport Adjustable Saimaa Still",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "vjl3g",
+      "name": "ДТК Stable Nord",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "96pnz",
+      "name": "Крепление на рукоятке переноски",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "1r3k1",
+      "name": "Крепление на рукоятке переноски",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "vjl7d",
+      "name": "Крепление прицела для M16A2",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073424).png"
+      ]
+    },
+    {
+      "id": "m0g77",
+      "name": "Кронштейн Кочетова «Патриот» с планкой Пикатинни",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "qjw7k",
+      "name": "Кронштейн СКС - ласточкин хвост",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "1r351",
+      "name": "Кронштейн-планка RIS",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "j56z0",
+      "name": "Ложе M1A с планками Пикатинни",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "0rv99",
+      "name": "Ложе Springfield M1A PACS",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "dm2l5",
+      "name": "ЛЦУ Compact Nord",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "g42w5",
+      "name": "Магазин 5.56 NATO PMAG, хаки",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "j52vg",
+      "name": "Магазин ПП-91",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "rw4zy",
+      "name": "Магазин ПП-2000",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "96p3w",
+      "name": "Пламегаситель «Крен»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "ok570",
+      "name": "Планка RIS на ПП-91 «Кедр»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073438).png"
+      ]
+    },
+    {
+      "id": "zzpdn",
+      "name": "Прицел «Композит 2.8»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "wjpdo",
+      "name": "Прицел коллиматорный «Баркас»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "7l6j7",
+      "name": "Прицел коллиматорный «Кобра»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "5lvk0",
+      "name": "Прицел коллиматорный «Перспектива»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "rw0d5",
+      "name": "Прицел коллиматорный «Bering OPTICS»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "2o2y6",
+      "name": "Прицел коллиматорный РУСАК",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073455).png"
+      ]
+    },
+    {
+      "id": "4qv4n",
+      "name": "Прицел коллиматорный Five-seveN",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073504).png"
+      ]
+    },
+    {
+      "id": "96vrz",
+      "name": "Прицел коллиматорный Sig Sauer SX",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073504).png"
+      ]
+    },
+    {
+      "id": "g4g6p",
+      "name": "Прицел коллиматорный Walther",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073504).png"
+      ]
+    },
+    {
+      "id": "rw0qz",
+      "name": "Прицел оптический NcStar VISM",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073504).png"
+      ]
+    },
+    {
+      "id": "n4qy9",
+      "name": "Прицел оптический Steiner",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073504).png"
+      ]
+    },
+    {
+      "id": "dm0z2",
+      "name": "РК-2",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073514).png"
+      ]
+    },
+    {
+      "id": "zzp6m",
+      "name": "Рукоятка Defense Nord",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073514).png"
+      ]
+    },
+    {
+      "id": "g4gw5",
+      "name": "Рукоятка Fortis Nord",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073514).png"
+      ]
+    },
+    {
+      "id": "6wp10",
+      "name": "Самодельный магазин 7.62x39",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073520).png"
+      ]
+    },
+    {
+      "id": "rw09v",
+      "name": "Тактическая накладка СКС",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073520).png"
+      ]
+    },
+    {
+      "id": "96v2y",
+      "name": "Тактическая рукоятка «Блиц»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073527).png"
+      ]
+    },
+    {
+      "id": "7l62j",
+      "name": "Тактическая рукоятка «Перо»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073527).png"
+      ]
+    },
+    {
+      "id": "6wv20",
+      "name": "Тактическая рукоятка «Утяжелитель»",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073527).png"
+      ]
+    },
+    {
+      "id": "5lv7q",
+      "name": "Тактическая рукоятка REG Fab Defence, серый",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073531).png"
+      ]
+    },
+    {
+      "id": "zzpvm",
+      "name": "Тактическая рукоятка REG Fab Defence, хаки",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073531).png"
+      ]
+    },
+    {
+      "id": "5lvmg",
+      "name": "Тактический блок AN/PEQ 15, хаки",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "y3prz",
+      "name": "Тактический блок AN/PEQ 15, черный",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "j56y7",
+      "name": "Тактический блок AN/PEQ 15, черный (зеленый лазер)",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "vjp5r",
+      "name": "Тактическое ложе для СКС",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "kn9mp",
+      "name": "Увеличенный магазин 5.45",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "7lp5j",
+      "name": "Увеличенный магазин PSG1",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "3gpr5",
+      "name": "Увеличенный магазин SIG Sauer P320",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "vjl4p",
+      "name": "Удлинитель магазина MP-133/MP-153",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "0rv69",
+      "name": "Цевье Б-21М",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "4qv7r",
+      "name": "Цевье с направляющей RIS для Uzi",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "qjr3j",
+      "name": "Цевье M1A с планкой Пикатинни",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "zzpwy",
+      "name": "Цевье MP5 с планками Пикатинни",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073543).png"
+      ]
+    },
+    {
+      "id": "5lvo1",
+      "name": "Цевье RIS P90",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073559).png"
+      ]
+    },
+    {
+      "id": "0rp7r",
+      "name": "Fortis RED Brake",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073608).png"
+      ]
+    },
+    {
+      "id": "rw4vl",
+      "name": "Hybrid 46",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073608).png"
+      ]
+    },
+    {
+      "id": "7lpwr",
+      "name": "Titan-9 Long",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073608).png"
+      ]
+    },
+    {
+      "id": "n4zkw",
+      "name": "Vendetta Precision VP-09 Interceptor",
+      "group": "attachment",
+      "screenshots": [
+        "image(20261104-073608).png"
+      ]
+    },
+    {
+      "id": "0nok",
+      "name": "Контейнер «Вязанка»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073625).png"
+      ]
+    },
+    {
+      "id": "p99d",
+      "name": "Контейнер «ИУ-2»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073625).png"
+      ]
+    },
+    {
+      "id": "9yyq",
+      "name": "Контейнер «КЗС-1»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073625).png"
+      ]
+    },
+    {
+      "id": "2v9v",
+      "name": "Контейнер «Колотун»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073625).png"
+      ]
+    },
+    {
+      "id": "w42z",
+      "name": "Контейнер «Овертон»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073629).png"
+      ]
+    },
+    {
+      "id": "g3ln",
+      "name": "Контейнер «Холодильник»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073629).png"
+      ]
+    },
+    {
+      "id": "3d11",
+      "name": "Контейнер «Холодок»",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073629).png"
+      ]
+    },
+    {
+      "id": "512o",
+      "name": "ZIVCAS ArcticSafe-6",
+      "group": "container",
+      "screenshots": [
+        "image(20261104-073629).png"
+      ]
+    },
+    {
+      "id": "51zo",
+      "name": "«Вьюк»",
+      "group": "backpacks",
+      "screenshots": [
+        "image(20261104-073639).png"
+      ]
+    },
+    {
+      "id": "zjqk",
+      "name": "Марафонская сумка",
+      "group": "backpacks",
+      "screenshots": [
+        "image(20261104-073639).png"
+      ]
+    },
+    {
+      "id": "yq90",
+      "name": "Рюкзак «Хитин»",
+      "group": "backpacks",
+      "screenshots": [
+        "image(20261104-073639).png"
+      ]
+    },
+    {
+      "id": "v667",
+      "name": "Сумка «Тюк»",
+      "group": "backpacks",
+      "screenshots": [
+        "image(20261104-073639).png"
+      ]
+    },
+    {
+      "id": "okrno",
+      "name": "Премиум на 2 дня",
+      "group": "premium",
+      "screenshots": [
+        "image(20261104-073653).png"
+      ]
+    },
+    {
+      "id": "n4lo6",
+      "name": "Премиум на 3 дня",
+      "group": "premium",
+      "screenshots": [
+        "image(20261104-073653).png"
+      ]
+    },
+    {
+      "id": "p60o6",
+      "name": "Премиум на 5 дней",
+      "group": "premium",
+      "screenshots": [
+        "image(20261104-073658).png"
+      ]
+    },
+    {
+      "id": "vjd5n",
+      "name": "Премиум на 7 дней",
+      "group": "premium",
+      "screenshots": [
+        "image(20261104-073658).png"
+      ]
+    },
+    {
+      "id": "dm195",
+      "name": "Премиум на 14 дней",
+      "group": "premium",
+      "screenshots": [
+        "image(20261104-073658).png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Inferred from source imports. Original Windows dependency lock was not supplied.
+# Needed for forecasting worker / process resource measurement.
+numpy
+psutil
+statsforecast

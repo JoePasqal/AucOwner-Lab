@@ -1,0 +1,18 @@
+{
+  "old": {
+    "app.py": "a7fe87424a0b472021c33054ee0bed1efe81d1bf0ac09e9016f9f7c0e08c9207",
+    "market.py": "eac5630056de12120721dca55f48e4cd96293760397cd0460689142264362136",
+    "catalog_additions.py": null,
+    "web/catalog/j0gv7.png": null,
+    "tests/test_gift_0437.py": null,
+    "tests/test_cosmetics_attachments.py": "038e3d6a39815084ca68a2da5ab4fe95b632cd138b15d9793f9b0231301d576f"
+  },
+  "new": {
+    "app.py": "5b3995a7208dad3ade82278e9dec33323c700aa85b8e958e99bd712c8200eee2",
+    "market.py": "c655398a53d7597d19e221c402032d5fb8117e21961124e8386ec423f1573c0c",
+    "catalog_additions.py": "aafd023a21ad554ec1f90226b204d1c02190d8075cfeee74ad9f62d28fe5b2d5",
+    "web/catalog/j0gv7.png": "c1a8a5852aa0b52dc604d2c776526730af9b48bc3f2872b3d988a58ac46f0061",
+    "tests/test_gift_0437.py": "ba0e65aa211a878ab9df23f3fbe5988a253d9a9ba707f041d8f1497d4a9b6b02",
+    "tests/test_cosmetics_attachments.py": "ae8e5850a0020c769913a3ac3000642585f2e413440b4a9a860471bbdbffd030"
+  }
+}

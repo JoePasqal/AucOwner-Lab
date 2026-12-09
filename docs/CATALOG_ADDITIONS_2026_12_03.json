@@ -1,0 +1,267 @@
+{
+  "source_revision": "0f7a837528097799c7c4c981ba589642b4292dba",
+  "added": [
+    {
+      "id": "151q",
+      "name": "Детектор широкого диапазона САК-2",
+      "group": "device",
+      "sheet": "Детекторы",
+      "subtype": "Детекторы"
+    },
+    {
+      "id": "g69g",
+      "name": "Детектор широкого диапазона «PIONEER-3»",
+      "group": "device",
+      "sheet": "Детекторы",
+      "subtype": "Детекторы"
+    },
+    {
+      "id": "6wl06",
+      "name": "«Йети»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "g4976",
+      "name": "«Морозная сталь»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "knzvv",
+      "name": "«Снежная история»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "qjngk",
+      "name": "«Морозостойкий»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "n4py3",
+      "name": "«Крокодил»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "p6r42",
+      "name": "«Сингулярность»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "vjr9d",
+      "name": "«Народное»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "dmqon",
+      "name": "«Слоты»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "2od26",
+      "name": "«Блаженная охота»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "3gr7g",
+      "name": "«Алые воды»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "7lr67",
+      "name": "«Крестоносец»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "6wrvy",
+      "name": "«Небесный атлас»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "96mvz",
+      "name": "«Ядерный закат»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "1rdv1",
+      "name": "«Гиена»",
+      "group": "cosmetics",
+      "sheet": "Облик / скин",
+      "subtype": "Облик / скин"
+    },
+    {
+      "id": "p6r05",
+      "name": "«Холодный расчет»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "969vq",
+      "name": "Chiappa Rhino",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "96wvq",
+      "name": "Старая лопата",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "zzlpk",
+      "name": "Танто Первопроходца",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "m0vkk",
+      "name": "«Черный копатель»",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "dmv0g",
+      "name": "Ножницы",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "7l569",
+      "name": "Нож Смотрителя",
+      "group": "weapon",
+      "sheet": "Оружие",
+      "subtype": "Оружие"
+    },
+    {
+      "id": "y3p73",
+      "name": "Рукоятка «Стальная хватка»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Обвесы и модули"
+    },
+    {
+      "id": "vjp97",
+      "name": "Прицел «Зоркий глаз»",
+      "group": "attachment",
+      "sheet": "Обвесы и модули",
+      "subtype": "Обвесы и модули"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "vn5g7",
+      "name": "Часть экзоброни «Куница»",
+      "reason": "Персональная привязка при получении"
+    }
+  ],
+  "pending": [
+    {
+      "id": "96qo0",
+      "name": "Кустарная граната",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "zzgn2",
+      "name": "Кустарный выстрел ВОГ-25",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "5lqjg",
+      "name": "Кустарный выстрел ВОГ-25П «Подкидыш»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "y316z",
+      "name": "Самодельный выстрел M381",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "wjnyp",
+      "name": "Самодельный выстрел M397",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "4qzjp",
+      "name": "Самодельная мини-граната",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "kny20",
+      "name": "Кустарная осколочная граната",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "j5pw7",
+      "name": "«Завеса»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "lywoj",
+      "name": "«Искра»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "rwl9g",
+      "name": "«Гром»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "0rw6d",
+      "name": "«Напалм»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "n4616",
+      "name": "«Подорожник»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    },
+    {
+      "id": "vjqvn",
+      "name": "«Вонючка»",
+      "category": "grenade",
+      "reason": "Категория не включена автоматически"
+    }
+  ]
+}
